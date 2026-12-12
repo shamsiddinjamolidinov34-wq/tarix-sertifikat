@@ -1,0 +1,51 @@
+{
+ "id": "u10-03", "book": "u10", "part": "U", "period": "modern", "order": 3,
+ "title": "Birinchi jahon urushi va Turkistondagi 1916-yilgi qo'zg'olon",
+ "src": "10-sinf O'zbekiston tarixi (2022), 6-7-mavzular, 46-52-betlar",
+ "lesson": [
+  {"h": "Urushning boshlanishi", "p": ["Birinchi jahon urushi 1914-yilda boshlangan. Antanta tarkibida Rossiya, Angliya va Fransiya bo'lgan. Qarshi tomonda Germaniya, Avstriya-Vengriya va Italiya boshchiligidagi ittifoq turgan.", "Rossiya ommaviy safarbarlik e'lon qilgan. Turkistondan urushga yevropalik qism vakillari 19 yoshdan 43 yoshgacha chaqirilgan. Mahalliy aholidan arzon mehnat kuchi sifatida foydalanishga harakat qilingan."]},
+  {"h": "Favqulodda holat", "p": ["1914-yilda Turkistonda favqulodda muhofaza holati e'lon qilingan. Tartibni buzganlar 50 so'mgacha jarima to'lashi yoki 3 oygacha qamalishi belgilangan.", "Davlat moliyasi inqirozga yuz tutgan. Xarajatlarni qoplash uchun Turkistonda paxtaga o'zgarmas davlat narxi joriy etilgan."]},
+  {"h": "Mardikorlik masalasi", "p": ["Front ortidagi ishlar uchun ishchi kuchi yetishmagan. Imperiya Turkiston, Sibir va Kavkazdagi mahalliy aholini mardikorlikka safarbar qila boshlagan.", "Erkaklarning ishga olinishi oilalarning asosiy boquvchisidan ajralishiga sabab bo'lgan."]},
+  {"h": "1916-yilgi qo'zg'olonning boshlanishi", "p": ["1916-yilda Turkistonda mardikorlikka olishga qarshi keng ommaviy chiqishlar boshlangan. Farg'ona viloyatida har beshta xonadondan bir kishi mardikorlikka olingan.", "Ro'yxat tuzishda mahalliy ma'muriyat vakillari adolatsizlikka yo'l qo'ygan. Badavlat xonadonlar pora evaziga ro'yxatdan chetda qolgan, kambag'al oilalardan esa bir erkak bo'lsa ham olingan."]},
+  {"h": "Dahbed va Jizzax", "p": ["1916-yil iyulida Dahbedda norozilik chiqishlari bo'lgan. Namoyishchilar ro'yxatlarni yirtib tashlagan.", "Jizzaxda mardikorlikka qarshi ommaviy qo'zg'olon ko'tarilgan. Hunarmandlar Damin kulol boshchiligida ro'yxat talab qilib, qishloq oqsoqoli huzuriga borgan. Qo'zg'olonchilar ketmon va tayoqlar bilan qurollangan. Ularning ko'pchiligi dehqon va hunarmand edi."]},
+  {"h": "Qo'zg'olonning bostirilishi va oqibatlari", "p": ["Turkistonda harbiy holat e'lon qilinib, rahbarlar va faollar o'lim jazosiga hukm etilgan. Qo'zg'olon ko'tarilgan qishloqlarga o't qo'yilgan.", "Qo'zg'olon yoz faslida bo'lgani uchun ekinzorlar nobud bo'lib, oziq-ovqat taqchilligi yuzaga kelgan. Miyon Buzruk «g'alla yetishmay qimmatchilik bo'la boshladi» deb yozgan.", "Kitobda bu qo'zg'olon «Jizzax fojiasi» nomi bilan keltirilgan."]}
+ ],
+ "dates": [
+  {"y": 1914, "t": "Birinchi jahon urushi boshlandi"},
+  {"y": 1914, "t": "Turkistonda favqulodda muhofaza holati e'lon qilindi"},
+  {"y": 1916, "t": "Turkistonda mardikorlikka qarshi keng ommaviy chiqishlar boshlandi"},
+  {"y": 1916, "t": "Iyulda Dahbedda norozilik chiqishlari bo'ldi"},
+  {"y": 1916, "t": "Jizzaxda mardikorlikka qarshi ommaviy qo'zg'olon ko'tarildi"}
+ ],
+ "people": [
+  {"n": "Damin kulol", "d": "Jizzaxda hunarmandlarga boshchilik qilgan, ro'yxat talab qilgan."},
+  {"n": "Miyon Buzruk", "d": "Qimmatchilik va qahatlik haqida yozgan muallif."}
+ ],
+ "terms": [
+  {"n": "Antanta", "d": "Rossiya, Angliya va Fransiyadan iborat ittifoq."},
+  {"n": "Safarbarlik", "d": "Aholini urush ehtiyojlari uchun chaqirish yoki ishga jalb etish."},
+  {"n": "Favqulodda muhofaza holati", "d": "1914-yilda Turkistonda e'lon qilingan tartib. Buzganlarga jarima va qamoq belgilangan."},
+  {"n": "Mardikorlik", "d": "Front ortidagi ishlar uchun majburan olinish."},
+  {"n": "Jizzax fojiasi", "d": "1916-yilgi qo'zg'olonning darslikdagi nomi."},
+  {"n": "Harbiy holat", "d": "Qo'zg'olonni bostirish uchun Turkistonda e'lon qilingan tartib."}
+ ],
+ "q": [
+  {"id": "u10-03-01", "t": "s", "c": "S", "d": 1, "pg": 46, "q": "Birinchi jahon urushi qaysi yilda boshlangan?", "o": ["1914-yil", "1912-yil", "1916-yil", "1917-yil"], "a": 0, "e": "Birinchi jahon urushi 1914-yilda boshlangan."},
+  {"id": "u10-03-02", "t": "s", "c": "S", "d": 2, "pg": 46, "q": "Turkistondan urushga chaqirilgan yevropalik qism vakillarining yoshi qanday belgilangan?", "o": ["18 yoshdan 35 yoshgacha", "21 yoshdan 50 yoshgacha", "19 yoshdan 43 yoshgacha", "20 yoshdan 40 yoshgacha"], "a": 2, "e": "Chaqiruv 19 yoshdan 43 yoshgacha bo'lgan yevropalik qism vakillariga tegishli bo'lgan."},
+  {"id": "u10-03-03", "t": "s", "c": "S", "d": 3, "pg": 47, "q": "Favqulodda muhofaza holati tartibini buzganlar uchun qanday jazo belgilangan?", "o": ["500 so'mgacha jarima yoki 1 yilgacha qamoq", "50 so'mgacha jarima yoki 3 oygacha qamoq", "5 so'mgacha jarima yoki 1 haftagacha qamoq", "100 so'mgacha jarima yoki 6 oygacha qamoq"], "a": 1, "e": "Tartibni buzganlar 50 so'mgacha jarima to'lashi yoki 3 oygacha qamalishi belgilangan."},
+  {"id": "u10-03-04", "t": "s", "c": "I", "d": 2, "pg": 47, "q": "Urush xarajatlarini qoplash maqsadida Turkistonda paxtaga qanday narx joriy etildi?", "o": ["Erkin bozor narxi", "Ikki barobar oshirilgan narx", "Xorijiy bozor narxi", "O'zgarmas davlat narxi"], "a": 3, "e": "Paxtaga o'zgarmas davlat narxi joriy etilgan."},
+  {"id": "u10-03-05", "t": "s", "c": "I", "d": 1, "pg": 46, "q": "Erkaklarning urush ishlariga olinishi oilalarga qanday ta'sir qilgan?", "o": ["Oilalar daromadi oshgan", "Oilalar shaharga ko'chgan", "Oilalar asosiy boquvchisidan ajralgan", "Oilalar soliqdan ozod etilgan"], "a": 2, "e": "Oilalar asosiy boquvchisidan ajralgan."},
+  {"id": "u10-03-06", "t": "s", "c": "S", "d": 1, "pg": 49, "q": "Turkistonda 1916-yilgi chiqishlar asosan nimaga qarshi ko'tarilgan?", "o": ["Mardikorlikka olishga", "Paxta narxining oshirilishiga", "Maktablarning yopilishiga", "Yer solig'ining ko'tarilishiga"], "a": 0, "e": "1916-yilgi chiqishlar mardikorlikka olishga qarshi bo'lgan."},
+  {"id": "u10-03-07", "t": "s", "c": "I", "d": 2, "pg": 49, "q": "Farg'ona viloyatida mardikorlikka olishda xonadonlarning qanchasidan bir kishi olingan?", "o": ["Har ikkitasidan", "Har beshtasidan", "Har o'ntasidan", "Har yigirmatasidan"], "a": 1, "e": "Farg'onada xonadonlarning har beshtasidan bir kishi olingan."},
+  {"id": "u10-03-08", "t": "s", "c": "S", "d": 1, "pg": 50, "q": "Jizzaxdagi qo'zg'olonchilar asosan nimalar bilan qurollangan edi?", "o": ["Miltiq va to'plar", "Ketmon va tayoqlar", "Qilich va nayzalar", "Kamon va o'qlar"], "a": 1, "e": "Qo'zg'olonchilar ketmon va tayoqlar bilan qurollangan."},
+  {"id": "u10-03-09", "t": "s", "c": "S", "d": 2, "pg": 51, "q": "Qo'zg'olonchilarning asosiy qismini kimlar tashkil etgan?", "o": ["Harbiy xizmatchilar", "Savdogarlar", "Ruhoniylar", "Dehqon va hunarmandlar"], "a": 3, "e": "Qo'zg'olonchilarning ko'pchiligi dehqon va hunarmandlar edi."},
+  {"id": "u10-03-10", "t": "s", "c": "S", "d": 2, "pg": 50, "q": "Qo'zg'olonchilar asosan nimalarga hujum qilgan?", "o": ["Harbiy va ma'muriy binolarga", "Masjid va madrasalarga", "Savdo rastalariga", "Temiryo'l stansiyalariga"], "a": 0, "e": "Hujum harbiy va ma'muriy binolarga qaratilgan."},
+  {"id": "u10-03-11", "t": "s", "c": "S", "d": 2, "pg": 50, "q": "Qo'zg'olonni bostirish uchun Turkistonda nima e'lon qilindi?", "o": ["Mustaqillik", "Muxtoriyat", "Federatsiya", "Harbiy holat"], "a": 3, "e": "Turkistonda harbiy holat e'lon qilinib, qo'zg'olon bostirilgan."},
+  {"id": "u10-03-12", "t": "s", "c": "I", "d": 2, "pg": 51, "q": "Qo'zg'olon yoz faslida bo'lgani qanday oqibatga olib kelgan?", "o": ["Hosil mo'l bo'lgan", "Ekinzorlar nobud bo'lib, oziq-ovqat taqchilligi yuzaga kelgan", "Narxlar tushib ketgan", "Soliqlar bekor qilingan"], "a": 1, "e": "Ekinzorlar nobud bo'lib, oziq-ovqat taqchilligi yuzaga kelgan."},
+  {"id": "u10-03-13", "t": "s", "c": "I", "d": 2, "pg": 46, "q": "Imperiya mahalliy aholidan front ortida qanday maqsadda foydalanmoqchi bo'lgan?", "o": ["Askar sifatida", "Arzon mehnat kuchi sifatida", "Tarjimon sifatida", "Soliq yig'uvchi sifatida"], "a": 1, "e": "Mahalliy aholidan arzon mehnat kuchi sifatida foydalanishga harakat qilingan."},
+  {"id": "u10-03-14", "t": "m", "c": "S", "d": 2, "pg": 50, "q": "Nomlarni ularning izohi bilan mos keltiring.", "l": ["Dahbed", "Jizzax", "Damin kulol", "Miyon Buzruk"], "r": ["Hunarmandlarga boshchilik qilgan kulol", "Qimmatchilik va qahatlik haqida yozgan muallif", "1916-yil iyulida norozilik chiqishlari bo'lgan joy", "Mardikorlikka qarshi ommaviy qo'zg'olon ko'tarilgan shahar", "1892-yilgi isyon bo'lgan shahar", "1898-yilgi qo'zg'olon bo'lgan shahar"], "a": [2, 3, 0, 1], "e": "Dahbedda iyul chiqishlari bo'lgan, Jizzaxda qo'zg'olon ko'tarilgan. Damin kulol hunarmandlarga rahbar, Miyon Buzruk muallif edi."},
+  {"id": "u10-03-15", "t": "o", "c": "S", "d": 1, "pg": 46, "q": "Urushning boshlanishi haqida javob yozing.", "p": [{"q": "Birinchi jahon urushida Rossiya qaysi ittifoq tarkibida bo'lgan?", "k": ["Antanta"]}, {"q": "1914-yilda Turkistonda qanday holat e'lon qilindi?", "k": ["Favqulodda muhofaza holati", "Favqulodda muhofaza", "Favqulodda holat"]}], "e": "Rossiya Antanta tarkibida edi. Turkistonda favqulodda muhofaza holati e'lon qilingan."},
+  {"id": "u10-03-16", "t": "o", "c": "I", "d": 2, "pg": 49, "q": "Mardikorlik ro'yxatlari haqida javob yozing.", "p": [{"q": "Ro'yxat tuzishda adolatsizlikka yo'l qo'ygan kimlar?", "k": ["Mahalliy ma'muriyat vakillari", "Mahalliy ma'muriyat", "Ma'muriyat vakillari"]}, {"q": "Badavlat xonadonlar ro'yxatdan nima evaziga chetda qolgan?", "k": ["Pora", "Pora evaziga"]}], "e": "Mahalliy ma'muriyat vakillari adolatsizlikka yo'l qo'ygan, badavlatlar pora evaziga chetda qolgan."},
+  {"id": "u10-03-17", "t": "o", "c": "S", "d": 3, "pg": 50, "q": "Jizzax qo'zg'oloni haqida javob yozing.", "p": [{"q": "1916-yilgi qo'zg'olonning darslikdagi nomini yozing.", "k": ["Jizzax fojiasi"]}, {"q": "Hunarmandlar ro'yxat talab qilib kimning huzuriga borgan?", "k": ["Qishloq oqsoqoli", "Oqsoqol"]}], "e": "Qo'zg'olon Jizzax fojiasi deb atalgan. Hunarmandlar qishloq oqsoqoli huzuriga borgan."}
+ ]
+}

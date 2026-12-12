@@ -1,0 +1,60 @@
+{
+ "id": "u10-04", "book": "u10", "part": "U", "period": "modern", "order": 4,
+ "title": "Buxoro amirligi, Xiva xonligi va qoraqalpoqlar madaniyati (XIX asr ikkinchi yarmi - XX asr boshi)",
+ "src": "10-sinf O'zbekiston tarixi (2022), 8-10-mavzular, 53-65-betlar",
+ "lesson": [
+  {"h": "Buxoro amirligidagi norozilik", "p": ["1885-yilda mo'l hosildan keyin soliq yig'uvchilar o'tgan yillar uchun ham xiroj talab qilgan. Dehqonlar to'lashdan bosh tortgan.", "Iyul oxirida ko'tarilgan qo'zg'olon amir Muzaffar lashkari tomonidan bostirilgan. 1888-yilda Ko'lob viloyatidagi norozilik ham bostirilgan."]},
+  {"h": "Buxoro iqtisodiyoti", "p": ["Chorjo'y, Kitob, Shahrisabz va Denov yirik savdo va hunarmandchilik markazlari bo'lgan. Buxoro gilamlariga ichki va tashqi bozorda talab katta edi. Hunarmandlar daromadining katta qismi soliqqa ketgan.", "1888-yilda amirlik hududidan birinchi temiryo'l o'tib, Buxoro Toshkent, Orenburg va Moskva bilan bog'langan. Yangi Buxoro stansiyasi Buxorodan 15 km uzoqda qurilgan."]},
+  {"h": "Buxoroda ta'lim", "p": ["Ta'lim boshlang'ich (maktab) va yuqori (madrasa) bosqichlardan iborat bo'lgan. Maktablar vaqf mulklari va xayri-ehsonlar hisobiga ishlagan. Buxoroda 350 ga yaqin an'anaviy maktab bo'lgan.", "Maktabga 5-12 yoshdagi bolalar qabul qilingan. Maktabdor domlaning asosiy haqi «payshanbalik noni» hisoblangan."]},
+  {"h": "Xiva xonligi", "p": ["1873-yildan keyin hosildor yerlarning katta qismi Rossiya tasarrufiga o'tgan. Xarajatlarni qoplash uchun yangi soliqlar joriy etilgan. Paxta yetishtirishga ixtisoslashuv kuchaygan.", "Xiva, Yangi Urganch, Qo'ng'irot, Toshhovuz va Gurlan markazlarga aylangan. Bog'ot, Mo'ynoq va Taxta yangi shaharlar bo'lgan."]},
+  {"h": "Qoraqalpoqlar va xalq qo'zg'oloni", "p": ["Qoraqalpoq urug'larini boshqarish uchun beklarbegi lavozimi joriy etilgan. Biylarni Xiva xonlari tayinlagan.", "XIX asr o'rtalarida Yangi Urganchda 15 ta masjid va 2 ta madrasa bo'lgan. Xiva saroy kutubxonasidan 300 qo'lyozma musodara qilingan.", "Jabr-zulm kuchaygach, Bobo Go'klan boshchiligida Biybozor va Nukus volostlarida xalq qo'zg'oloni bo'lgan."]},
+  {"h": "Qoraqalpoq ta'limi va ijodkorlari", "p": ["1841-yilda Mang'it hokimi Xo'janiyoz Tosh madrasani qurdirgan. XIX asr boshlarida qoraqalpoqlarda 318 ta maktab faoliyat yuritgan.", "Kunxo'ja, Otash Olshinboy, Ajiniyoz va Berdaq nomlari keng tanilgan. Ajiniyozning «Bo'zatov» dostonida qoraqalpoqlarning ko'chib yurish hayoti tasvirlangan. Berdaq ijodida zulm qoralangan."]},
+  {"h": "Xalq og'zaki ijodi", "p": ["Qoraqalpoq og'zaki ijodi dostonlar, termalar va o'lanlarda saqlangan. To'y va bayramlarda «Qirq qiz» kabi dostonlar kuylangan.", "«Qirq qiz»da Sarkub hukmdori Olloyorning qizi Guloyim va uning qirq kanizagi dushmanga qarshi kurashgan. Dostonning bosh g'oyasi yuksak vatanparvarlik va xalqqa fidoyilikdir."]}
+ ],
+ "dates": [
+  {"y": 1841, "t": "Mang'it hokimi Xo'janiyoz Tosh madrasani qurdirdi"},
+  {"y": 1873, "t": "Xivada hosildor yerlarning katta qismi Rossiya tasarrufiga o'tdi"},
+  {"y": 1885, "t": "Buxoroda dehqonlar qo'zg'oloni, amir lashkari bostirdi"},
+  {"y": 1888, "t": "Amirlik hududidan birinchi temiryo'l o'tdi"},
+  {"y": 1888, "t": "Ko'lob viloyatidagi norozilik bostirildi"}
+ ],
+ "people": [
+  {"n": "Amir Muzaffar", "d": "Buxoro amiri. Uning lashkari 1885-yilgi dehqonlar qo'zg'olonini bostirgan."},
+  {"n": "A. Middendorf", "d": "Rus olimi. Buxoro maktablarini savodxonlik namunasi sifatida ko'rsatgan."},
+  {"n": "Xo'janiyoz", "d": "Mang'it hokimi. 1841-yilda Tosh madrasani qurdirgan."},
+  {"n": "Bobo Go'klan", "d": "Biybozor va Nukus volostlaridagi xalq qo'zg'olonining rahbari."},
+  {"n": "Kunxo'ja (1799-1880)", "d": "Qoraqalpoq ijodkori. Ijodida ovul ahlining mehnati kuylangan."},
+  {"n": "Otash Olshinboy (1788-1875)", "d": "Qoraqalpoq ijodkori, XIX asr oxirida keng tanilgan."},
+  {"n": "Ajiniyoz (1824-1878)", "d": "Oxund, shoir. «Bo'zatov» dostoni muallifi."},
+  {"n": "Berdaq (1827-1900)", "d": "Qoraqalpoq shoiri. Ijodida zulm qoralangan."}
+ ],
+ "terms": [
+  {"n": "Payshanbalik noni", "d": "Har payshanba keltiriladigan, maktabdor domlaning asosiy haqi."},
+  {"n": "Beklarbegi", "d": "Qoraqalpoq urug'larini boshqarish uchun joriy etilgan lavozim."},
+  {"n": "Biy", "d": "Qoraqalpoq urug'ini boshqargan shaxs. Uni Xiva xoni tayinlagan."},
+  {"n": "Oxund", "d": "O'qimishli, ilmli kishi. Xalq dostonlarining mahoratli kuychisi."},
+  {"n": "Doston", "d": "Qahramonlik haqidagi she'riy asar."},
+  {"n": "Tosh madrasa", "d": "1841-yilda Xo'janiyoz qurdirgan madrasa."},
+  {"n": "Vaqf", "d": "Maktab va madrasalarni moliyalashtirgan mulk."}
+ ],
+ "q": [
+  {"id": "u10-04-01", "t": "s", "c": "I", "d": 2, "pg": 53, "q": "1885-yilda Buxoro amirligida dehqonlar qo'zg'olonining sababi nima edi?", "o": ["O'tgan yillar uchun ham xiroj talab qilinishi", "Paxta narxining tushib ketishi", "Maktablarning yopib qo'yilishi", "Yerlarning Rossiyaga berilishi"], "a": 0, "e": "Mo'l hosildan keyin soliq yig'uvchilar o'tgan yillar uchun ham xiroj talab qilgan."},
+  {"id": "u10-04-02", "t": "s", "c": "S", "d": 2, "pg": 53, "q": "1885-yil iyul oxiridagi dehqonlar qo'zg'oloni kimning qo'shini tomonidan bostirilgan?", "o": ["Kaufman qo'shini", "Amir Muzaffar lashkari", "Xiva xoni qo'shini", "Qo'qon amirlashkari"], "a": 1, "e": "Dehqonlar amir Muzaffar lashkari bilan to'qnashib, mag'lub bo'lgan."},
+  {"id": "u10-04-03", "t": "s", "c": "I", "d": 2, "pg": 54, "q": "1888-yilda amirlik hududidan o'tgan temiryo'l Buxoroni qaysi shaharlar bilan bog'lagan?", "o": ["Samarqand, Qo'qon va Xiva", "Kobul, Mashhad va Tehron", "Verniy, Omsk va Tomsk", "Toshkent, Orenburg va Moskva"], "a": 3, "e": "Temiryo'l Buxoroni Toshkent, Orenburg va Moskva bilan bog'lagan."},
+  {"id": "u10-04-04", "t": "s", "c": "I", "d": 2, "pg": 54, "q": "Buxoro hunarmandlari daromadining katta qismi nimaga ketgan?", "o": ["Xomashyo xaridiga", "Ustaxona ijarasiga", "Behisob soliqlarni to'lashga", "Xayriya ishlariga"], "a": 2, "e": "Daromadning katta qismi soliqlarga ketgani uchun korxonalarni kengaytirishga mablag' qolmagan."},
+  {"id": "u10-04-05", "t": "s", "c": "M", "d": 2, "pg": 56, "q": "Buxoroda XIX asr oxiri - XX asr boshlarida taxminan nechta an'anaviy maktab faoliyat ko'rsatgan?", "o": ["50 ga yaqin", "150 ga yaqin", "350 ga yaqin", "1000 ga yaqin"], "a": 2, "e": "Buxoroda 350 ga yaqin an'anaviy maktab bo'lgan."},
+  {"id": "u10-04-06", "t": "s", "c": "M", "d": 2, "pg": 56, "q": "Buxoro maktablarining moddiy asosini nimalar tashkil etgan?", "o": ["Davlat byudjeti", "Vaqf mulklari va xayri-ehsonlar", "Xorijiy yordam", "Savdo foydasi"], "a": 1, "e": "Maktablar vaqf mulklari va xayri-ehsonlar hisobiga ishlagan."},
+  {"id": "u10-04-07", "t": "s", "c": "I", "d": 1, "pg": 58, "q": "1873-yildan keyin Xiva xonligida hosildor yerlarning katta qismi kimning tasarrufiga o'tgan?", "o": ["Rossiya", "Buxoro amirligi", "Qoraqalpoq biylari", "Qo'qon xonligi"], "a": 0, "e": "Hosildor yerlarning katta qismi Rossiya tasarrufiga o'tgan."},
+  {"id": "u10-04-08", "t": "s", "c": "S", "d": 2, "pg": 60, "q": "XIX asr ikkinchi yarmida qoraqalpoq urug'larini boshqarish uchun qaysi lavozim joriy etilgan?", "o": ["Devonbegi", "Qo'shbegi", "Amirlashkar", "Beklarbegi"], "a": 3, "e": "Qoraqalpoq urug'larini boshqarish uchun beklarbegi lavozimi joriy etilgan."},
+  {"id": "u10-04-09", "t": "s", "c": "M", "d": 2, "pg": 61, "q": "XIX asr o'rtalarida Yangi Urganchda nechta masjid va madrasa faoliyat yuritgan?", "o": ["5 ta masjid va 1 ta madrasa", "15 ta masjid va 2 ta madrasa", "30 ta masjid va 10 ta madrasa", "2 ta masjid va 15 ta madrasa"], "a": 1, "e": "Yangi Urganchda 15 ta masjid va 2 ta madrasa bo'lgan."},
+  {"id": "u10-04-10", "t": "s", "c": "S", "d": 2, "pg": 61, "q": "Qoraqalpoqlarga jabr-zulm kuchaygach, Biybozor va Nukus volostlarida qo'zg'olonga kim boshchilik qilgan?", "o": ["Bobo Go'klan", "Ajiniyoz", "Berdaq", "Xo'janiyoz"], "a": 0, "e": "Xalq qo'zg'olonini Bobo Go'klan boshqargan."},
+  {"id": "u10-04-11", "t": "s", "c": "M", "d": 1, "pg": 62, "q": "1841-yilda Tosh madrasani kim qurdirgan?", "o": ["Amir Muzaffar", "Muhammad Rahimxon II", "Mang'it hokimi Xo'janiyoz", "Kunxo'ja"], "a": 2, "e": "Tosh madrasa 1841-yilda Mang'it hokimi Xo'janiyoz tomonidan qurdirilgan."},
+  {"id": "u10-04-12", "t": "s", "c": "M", "d": 2, "pg": 62, "q": "XIX asr boshlarida qoraqalpoqlarda nechta maktab faoliyat yuritgan?", "o": ["118 ta", "218 ta", "518 ta", "318 ta"], "a": 3, "e": "Qoraqalpoqlarda 318 ta maktab bo'lgan."},
+  {"id": "u10-04-13", "t": "s", "c": "M", "d": 2, "pg": 63, "q": "Ajiniyozning qaysi dostoni qoraqalpoqlarning ko'chib yurish hayotini tasvirlaydi?", "o": ["Qirq qiz", "Alpomish", "Go'ro'g'li", "Bo'zatov"], "a": 3, "e": "Ajiniyozning «Bo'zatov» dostonida ko'chib yurish hayoti tasvirlangan."},
+  {"id": "u10-04-14", "t": "s", "c": "M", "d": 2, "pg": 65, "q": "«Qirq qiz» dostonining bosh g'oyasi nima?", "o": ["Tijorat va boylik", "Yuksak vatanparvarlik va xalqqa fidoyilik", "Diniy ta'lim", "Hunarmandchilik sirlari"], "a": 1, "e": "Dostonning bosh g'oyasi yuksak vatanparvarlik va xalqqa fidoyilikdir."},
+  {"id": "u10-04-15", "t": "m", "c": "M", "d": 3, "pg": 62, "q": "Qoraqalpoq ijodkorlarini ularning yashagan yillari bilan mos keltiring.", "l": ["Kunxo'ja", "Otash Olshinboy", "Ajiniyoz", "Berdaq"], "r": ["1827-1900", "1799-1880", "1850-1910", "1788-1875", "1824-1878", "1841-1900"], "a": [1, 3, 4, 0], "e": "Kunxo'ja 1799-1880, Otash Olshinboy 1788-1875, Ajiniyoz 1824-1878, Berdaq 1827-1900 yillarda yashagan."},
+  {"id": "u10-04-16", "t": "o", "c": "M", "d": 2, "pg": 57, "q": "Buxoro maktablari haqida javob yozing.", "p": [{"q": "Maktabdor domlaning asosiy haqi nima deb atalgan?", "k": ["Payshanbalik noni", "Payshanba noni"]}, {"q": "O'g'il bolalar maktablari ko'pincha qaysi bino qoshida bo'lgan?", "k": ["Masjid", "Masjid qoshida", "Masjidlar qoshida"]}], "e": "Domlaning asosiy haqi payshanbalik noni edi. O'g'il bolalar maktablari ko'pincha masjidlar qoshida bo'lgan."},
+  {"id": "u10-04-17", "t": "o", "c": "M", "d": 3, "pg": 62, "q": "Qoraqalpoq ta'limi va ijodi haqida javob yozing.", "p": [{"q": "O'qimishli, ilmli kishi va xalq dostonlarining mahoratli kuychisi qanday ataladi?", "k": ["Oxund"]}, {"q": "Ajiniyoz Xivada qaysi madrasada o'qigan?", "k": ["Sherg'ozixon", "Sherg'ozixon madrasasi"]}], "e": "Bunday kishi oxund deyilgan. Ajiniyoz Xivadagi Sherg'ozixon madrasasida o'qigan."},
+  {"id": "u10-04-18", "t": "o", "c": "M", "d": 3, "pg": 65, "q": "«Qirq qiz» dostoni haqida javob yozing.", "p": [{"q": "Dostonning qahramoni bo'lgan qizning ismini yozing.", "k": ["Guloyim"]}, {"q": "Dostonda Sarkub hukmdorining ismi nima?", "k": ["Olloyor"]}], "e": "Doston qahramoni Guloyim, uning otasi Sarkub hukmdori Olloyor edi."}
+ ]
+}

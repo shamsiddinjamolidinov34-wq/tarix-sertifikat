@@ -1,0 +1,68 @@
+{
+ "id": "u10-02", "book": "u10", "part": "U", "period": "modern", "order": 2,
+ "title": "Turkistonda boshqaruv tizimi va milliy-ozodlik harakatlari",
+ "src": "10-sinf O'zbekiston tarixi (2022), 4-5-mavzular, 33-45-betlar",
+ "lesson": [
+  {"h": "Harbiy-xalq boshqaruvi", "p": ["Turkistonda boshqaruv harbiy zobitlar qo'liga o'tgan. Gubernator harbiy va fuqarolik ishlarini birlashtirgan, bu tizim «harbiy-xalq boshqaruvi» deb atalgan.", "1865-yilda imperator Aleksandr II Muvaqqat Nizomni tasdiqlagan. Viloyatlar uyezdlarga, ular uchastka va volostlarga bo'lingan. Uyezdlarni harbiy zobitlar boshqargan."]},
+  {"h": "Mahalliy lavozimlar", "p": ["Quyi lavozimlarda mahalliy aholi ishlagan: volost boshlig'i (mingboshi), qishloq oqsoqoli, ovul boshlig'i. Xalq sudyalari o'troq aholida qozilar, ko'chmanchi aholida biylar bo'lgan.", "General-gubernator S. Duxovskoy o'lkaning tarixiy va etnografik xususiyatlariga alohida e'tibor berishni talab qilgan."]},
+  {"h": "Nizomlar va ko'chirish siyosati", "p": ["1877-yilda Toshkentda Shahar nizomi joriy etilib, shahar boshqaruvi Dumaga o'tgan. 1885-yildan Buxoroda Rossiya imperatorining siyosiy agentligi ishlagan.", "1886-yilda Aleksandr III yangi Nizomni tasdiqlagan. Unga ko'ra Zarafshon okrugi Samarqand viloyatiga aylantirilgan. Rossiyadan ko'chib kelganlar yer va mablag' bilan ta'minlangan, 5 yil soliqdan ozod etilgan."]},
+  {"h": "Vaqf mulki", "p": ["Vaqf nazorati viloyat ma'muriyatiga o'tgan. Yangi vaqf hujjatlari faqat general-gubernator roziligi bilan tasdiqlangan.", "Nazorat mustamlakachi vakillar qo'liga o'tgach, masjid va maktablarning moddiy ahvoli yomonlashgan."]},
+  {"h": "Norozilik sabablari va qo'zg'olonlar", "p": ["Rossiya sanoati mahsulotlari bozorlarni to'ldirib, hunarmandchilikni inqirozga uchratgan. Soliqlar va majburiyatlar og'ir bo'lgan.", "1878-yilda Mingtepada Yetimxon boshchiligida qo'zg'olon ko'tarilgan. 1879-yil kuzida Farg'onada, 1880-yil noyabrida Xo'jand va O'ratepada, 1885-yilda Andijonda Darvishxon boshchiligida harakatlar bo'lgan."]},
+  {"h": "Vabo isyoni", "p": ["1892-yil martda Afg'onistonda tarqalgan vabo iyunda Toshkentda qayd etilgan. Sanitariya tadbirlari xalqqa tushuntirilmagan.", "1892-yil 24-iyunda «Vabo isyoni» boshlangan. Shahar boshlig'i S. Putinsev muzokara o'rniga kuch ishlatgan. 18-iyundan «Harbiy holatda deb e'lon qilingan joylar» haqidagi Qoida kuchga kirgan.", "Qo'zg'olondan so'ng o'lkada mirshablik holati joriy etilgan. «Kuchli muhofaza»da general-gubernator majlislarni tarqatish va istalgan kishini surgun qilish huquqini olgan."]},
+  {"h": "Andijon qo'zg'oloni", "p": ["1898-yilda Andijonda Dukchi eshon (Muhammad Ali) boshchiligida qo'zg'olon boshlangan. Qo'zg'olonchilar harbiy kazarmaga hujum qilgan, ammo chekinishga majbur bo'lgan.", "General-gubernator N. Korolkov jazo ekspeditsiyasiga rahbarlik qilgan. Qo'zg'olon bostirilsa ham, kurash to'xtamagan.", "1880-1890-yillarda ko'chib kelganlar hisobiga o'lkada pravoslav jamoalari shakllanib, cherkovlar qurilgan."]}
+ ],
+ "dates": [
+  {"y": 1865, "t": "Aleksandr II Muvaqqat Nizomni tasdiqladi"},
+  {"y": 1867, "t": "Nizom loyihasi asosida boshqaruv tuzilmasi belgilandi"},
+  {"y": 1877, "t": "Toshkentda Shahar nizomi joriy etildi"},
+  {"y": 1878, "t": "Mingtepada Yetimxon qo'zg'oloni"},
+  {"y": 1880, "t": "Xo'jand va O'ratepada xalq harakati"},
+  {"y": 1885, "t": "Buxoroda Rossiya siyosiy agentligi faoliyati yo'lga qo'yildi"},
+  {"y": 1886, "t": "Aleksandr III yangi Turkiston nizomini tasdiqladi"},
+  {"y": 1892, "t": "Toshkentda Vabo isyoni"},
+  {"y": 1898, "t": "Andijonda Dukchi eshon qo'zg'oloni"}
+ ],
+ "people": [
+  {"n": "Aleksandr II", "d": "Rossiya imperatori. 1865-yilda Muvaqqat Nizomni tasdiqlagan."},
+  {"n": "S. Duxovskoy", "d": "Turkiston general-gubernatori. O'lkaning xususiyatlariga e'tibor berishni talab qilgan."},
+  {"n": "Yetimxon", "d": "1878-yilgi Mingtepa qo'zg'olonining rahbari."},
+  {"n": "Darvishxon", "d": "1885-yilda Andijonda qo'zg'olonga boshchilik qilgan."},
+  {"n": "S. Putinsev", "d": "Toshkent shahar boshlig'i. Vabo isyonida muzokara o'rniga kuch ishlatgan."},
+  {"n": "Muhammad Yoqub", "d": "Eski shahar oqsoqoli."},
+  {"n": "Dukchi eshon (Muhammad Ali)", "d": "1898-yilgi Andijon qo'zg'olonining rahbari."},
+  {"n": "N. Korolkov", "d": "General-gubernator. Andijon qo'zg'olonini bostirgan jazo ekspeditsiyasiga rahbarlik qilgan."}
+ ],
+ "terms": [
+  {"n": "Harbiy-xalq boshqaruvi", "d": "Gubernator qo'lida harbiy va fuqarolik ishlari birlashgan boshqaruv tizimi."},
+  {"n": "Uyezd", "d": "Viloyat tarkibidagi bo'linma. Uni harbiy zobitlar boshqargan."},
+  {"n": "Uchastka pristavi", "d": "Uchastkani boshqargan mansabdor."},
+  {"n": "Volost boshlig'i (mingboshi)", "d": "Volost boshqaruvini olib borgan mahalliy vakil."},
+  {"n": "Xalq sudyalari", "d": "O'troq aholida qozilar, ko'chmanchi aholida biylar."},
+  {"n": "Duma", "d": "1877-yildan Toshkentda shahar boshqaruvini olgan organ."},
+  {"n": "Vaqf yerlari", "d": "Masjid, madrasa kabi diniy muassasalarga tegishli yerlar."},
+  {"n": "Eshon", "d": "Dindorlar orasida obro' qozongan diniy rahnamo unvoni."},
+  {"n": "Vabo isyoni", "d": "1892-yil 24-iyunda Toshkentda boshlangan qo'zg'olon. Toshotar voqeasi ham deyiladi."},
+  {"n": "Kuchli muhofaza", "d": "General-gubernatorga majlislarni tarqatish va kishilarni surgun qilish huquqini bergan tartib."}
+ ],
+ "q": [
+  {"id": "u10-02-01", "t": "s", "c": "S", "d": 1, "pg": 33, "q": "Turkiston o'lkasidagi boshqaruv tizimi darslikda qanday atalgan?", "o": ["Xon boshqaruvi", "Fuqarolik boshqaruvi", "Harbiy-xalq boshqaruvi", "Vassal boshqaruvi"], "a": 2, "e": "Gubernator harbiy va fuqarolik ishlarini birlashtirgan tizim harbiy-xalq boshqaruvi deb atalgan."},
+  {"id": "u10-02-02", "t": "s", "c": "S", "d": 1, "pg": 33, "q": "1865-yilda Turkiston viloyatini idora qilish to'g'risidagi Muvaqqat Nizomni qaysi imperator tasdiqlagan?", "o": ["Aleksandr II", "Aleksandr III", "Nikolay II", "Pyotr I"], "a": 0, "e": "Muvaqqat Nizomni 1865-yilda Aleksandr II tasdiqlagan. Yangi Nizomni 1886-yilda Aleksandr III tasdiqlagan."},
+  {"id": "u10-02-03", "t": "s", "c": "S", "d": 2, "pg": 34, "q": "General-gubernator S. Duxovskoy nimaga alohida e'tibor berilishini talab qilgan?", "o": ["Harbiy qal'alar qurilishini kuchaytirishga", "Paxta yetishtirishni ko'paytirishga", "Rossiyadan ko'chirishni tezlashtirishga", "O'lkaning tarixiy va etnografik xususiyatlariga"], "a": 3, "e": "Duxovskoy o'lkaning tarixiy va etnografik xususiyatlariga alohida e'tibor berishni talab qilgan."},
+  {"id": "u10-02-04", "t": "s", "c": "S", "d": 1, "pg": 34, "q": "Viloyatlar bo'lingan uyezdlar kimlarning boshqaruvida bo'lgan?", "o": ["Mahalliy beklar", "Xon noiblari", "Diniy ulamolar", "Harbiy zobitlar"], "a": 3, "e": "Uyezdlar harbiy zobitlar boshqaruvida bo'lgan."},
+  {"id": "u10-02-05", "t": "s", "c": "S", "d": 3, "pg": 34, "q": "Xalq sudyalari o'troq va ko'chmanchi aholida kimlar bo'lgan?", "o": ["O'troqlarda biylar, ko'chmanchilarda qozilar", "O'troqlarda qozilar, ko'chmanchilarda biylar", "Ikkalasida ham mingboshilar", "Ikkalasida ham yuzboshilar"], "a": 1, "e": "O'troq aholida qozilar, ko'chmanchi aholida biylar xalq sudyalari bo'lgan."},
+  {"id": "u10-02-06", "t": "s", "c": "I", "d": 2, "pg": 37, "q": "1886-yilgi Nizomga ko'ra Rossiyadan ko'chib kelganlar necha yil soliqdan ozod etilgan?", "o": ["2 yil", "3 yil", "10 yil", "5 yil"], "a": 3, "e": "Ko'chib kelganlar 5 yil soliqdan ozod etilgan."},
+  {"id": "u10-02-07", "t": "s", "c": "I", "d": 2, "pg": 38, "q": "Vaqf mulklari nazorati mustamlakachi vakillar qo'liga o'tgach, masjid va maktablarning ahvoli qanday o'zgargan?", "o": ["Moddiy ahvoli yaxshilangan", "Moddiy ahvoli yomonlashgan", "Soni ikki barobar oshgan", "Davlat ta'minotiga o'tgan"], "a": 1, "e": "Vaqf nazorati mustamlakachilar qo'liga o'tgach, masjid va maktablarning moddiy ahvoli yomonlashgan."},
+  {"id": "u10-02-08", "t": "s", "c": "S", "d": 1, "pg": 39, "q": "1878-yilda Mingtepada qo'zg'olonga kim boshchilik qilgan?", "o": ["Yetimxon", "Darvishxon", "Dukchi eshon", "Po'latxon"], "a": 0, "e": "Mingtepa qo'zg'olonini 1878-yilda Yetimxon boshqargan."},
+  {"id": "u10-02-09", "t": "s", "c": "S", "d": 2, "pg": 41, "q": "1880-yil noyabrida qaysi tumanlarda xalq harakatlari bo'lgan?", "o": ["Andijon va Namangan", "Xo'jand va O'ratepa", "Jizzax va Zomin", "Samarqand va Kattaqo'rg'on"], "a": 1, "e": "1880-yil noyabrida Xo'jand va O'ratepa tumanlarida xalq harakatlari bo'lgan."},
+  {"id": "u10-02-10", "t": "s", "c": "S", "d": 3, "pg": 41, "q": "«Vabo isyoni» Toshkentda qaysi sanada boshlangan?", "o": ["1892-yil 18-iyun", "1885-yil 24-iyun", "1892-yil 24-iyun", "1898-yil 24-iyun"], "a": 2, "e": "Vabo isyoni 1892-yil 24-iyunda boshlangan. 18-iyunda esa harbiy holat haqidagi Qoida kuchga kirgan."},
+  {"id": "u10-02-11", "t": "s", "c": "S", "d": 2, "pg": 36, "q": "1886-yilgi Nizomga ko'ra Zarafshon okrugi nimaga aylantirilgan?", "o": ["Toshkent uyezdiga", "Farg'ona viloyatiga", "Samarqand viloyatiga", "Sirdaryo viloyatiga"], "a": 2, "e": "Zarafshon okrugi Samarqand viloyatiga aylantirilgan."},
+  {"id": "u10-02-12", "t": "s", "c": "I", "d": 2, "pg": 39, "q": "Darslikka ko'ra, milliy-ozodlik harakatlarining sabablaridan biri qaysi?", "o": ["Ko'chmanchilarning soliqdan butunlay ozod etilishi", "Paxta narxining keskin oshirib yuborilishi", "Vaqf yerlari ulushining ko'paytirilishi", "Rossiya sanoati mahsulotlari bozorni to'ldirib, hunarmandchilikni inqirozga uchratishi"], "a": 3, "e": "Rossiya mahsulotlari bozorni to'ldirib, ko'p hunarmandchilik turlarini inqirozga uchratgan. Soliqlar ham og'ir edi."},
+  {"id": "u10-02-13", "t": "s", "c": "M", "d": 2, "pg": 42, "q": "Darslikka ko'ra, 1880-1890-yillarda ko'chib kelganlar hisobiga o'lkada qaysi jamoalar ko'plab shakllangan?", "o": ["Pravoslav", "Katolik", "Buddaviy", "Lyuteran"], "a": 0, "e": "Ko'chib kelganlar hisobiga pravoslav jamoalari shakllanib, cherkovlar qurilgan."},
+  {"id": "u10-02-14", "t": "s", "c": "M", "d": 2, "pg": 44, "q": "«Eshon» so'zi darslikda qanday izohlangan?", "o": ["Qishloq oqsoqolining yordamchisi", "Dindorlar orasida obro' qozongan diniy rahnamo unvoni", "Madrasa mudarrisining nomi", "Xonning maslahatchisi"], "a": 1, "e": "Eshon dindorlar orasida obro' qozongan diniy rahnamo unvonidir."},
+  {"id": "u10-02-15", "t": "m", "c": "S", "d": 2, "pg": 36, "q": "Yillarni voqealar bilan mos keltiring.", "l": ["1865-yil", "1867-yil", "1885-yil", "1886-yil"], "r": ["Toshkentda Shahar nizomi joriy etildi", "Aleksandr III yangi Nizomni tasdiqladi", "Muvaqqat Nizom tasdiqlandi", "Vabo isyoni boshlandi", "Buxoroda siyosiy agentlik faoliyati yo'lga qo'yildi", "Nizom loyihasi asosida boshqaruv tuzilmasi belgilandi"], "a": [2, 5, 4, 1], "e": "1865-yilda Muvaqqat Nizom, 1867-yilda Nizom loyihasi, 1885-yilda siyosiy agentlik, 1886-yilda yangi Nizom."},
+  {"id": "u10-02-16", "t": "m", "c": "S", "d": 2, "pg": 34, "q": "Lavozim yoki organni uning vazifasi bilan mos keltiring.", "l": ["Volost boshlig'i (mingboshi)", "Uchastka pristavi", "Mirob", "Duma"], "r": ["Sug'orish ishlari bilan shug'ullangan", "Uchastkani boshqargan mansabdor", "Toshkentda shahar boshqaruvini olgan organ", "Volostni boshqargan mahalliy vakil", "Vaqf mulkining nazoratchisi", "Sudlov ishlari bilan shug'ullangan qozi"], "a": [3, 1, 0, 2], "e": "Mingboshi volostni, pristav uchastkani boshqargan. Mirob sug'orish bilan shug'ullangan, Duma shahar boshqaruvini olgan."},
+  {"id": "u10-02-17", "t": "o", "c": "S", "d": 2, "pg": 41, "q": "1892-yilgi voqealar haqida javob yozing.", "p": [{"q": "Toshkentda 1892-yilda boshlangan qo'zg'olon qanday nom bilan atalgan?", "k": ["Vabo isyoni", "Toshotar voqeasi", "Vabo qo'zg'oloni"]}, {"q": "O'sha paytdagi Toshkent shahar boshlig'ining familiyasini yozing.", "k": ["Putinsev", "S. Putinsev"]}], "e": "Qo'zg'olon Vabo isyoni deb atalgan. Shahar boshlig'i S. Putinsev edi."},
+  {"id": "u10-02-18", "t": "o", "c": "S", "d": 2, "pg": 44, "q": "1898-yilgi Andijon qo'zg'oloni haqida javob yozing.", "p": [{"q": "Qo'zg'olon rahbarining laqabini yozing.", "k": ["Dukchi eshon", "Dukchi"]}, {"q": "Jazo ekspeditsiyasiga shaxsan rahbarlik qilgan general-gubernatorning familiyasini yozing.", "k": ["Korolkov", "N. Korolkov"]}], "e": "Qo'zg'olon rahbari Dukchi eshon, jazo ekspeditsiyasi rahbari general-gubernator N. Korolkov edi."},
+  {"id": "u10-02-19", "t": "o", "c": "S", "d": 2, "pg": 41, "q": "1885-yilgi Andijon harakati haqida javob yozing.", "p": [{"q": "1885-yilda Andijonda qo'zg'olonga kim boshchilik qilgan?", "k": ["Darvishxon", "Darvish xon"]}, {"q": "Qo'zg'olon qaysi shaharda ko'tarilgan?", "k": ["Andijon", "Andijonda"]}], "e": "1885-yilda Andijonda Darvishxon boshchiligida qo'zg'olon ko'tarilgan."}
+ ]
+}

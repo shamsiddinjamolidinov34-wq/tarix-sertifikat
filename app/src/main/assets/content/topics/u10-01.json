@@ -1,0 +1,67 @@
+{
+ "id": "u10-01", "book": "u10", "part": "U", "period": "modern", "order": 1,
+ "title": "Xonliklar Rossiya bosqini arafasida, Turkistonning bosib olinishi va vassallik",
+ "src": "10-sinf O'zbekiston tarixi (2022), 1-3-mavzular, 6-32-betlar",
+ "lesson": [
+  {"h": "Uch xonlik bosqin arafasida", "p": ["Buxoro amirligini mang'itlar, Xiva xonligini qo'ng'irotlar, Qo'qon xonligini minglar sulolasi boshqargan.", "Qo'qon xonligi XVIII asr boshlarida tashkil topgan va 15 ta beklikka bo'lingan. Xonliklar bir-birini qo'llab-quvvatlamagan, o'zaro nizolar ularni zaiflashtirgan."]},
+  {"h": "Iqtisodiy ahvol", "p": ["Aholi yer egalarining yerida ishlab, hosilning bir qismini xiroj sifatida to'lagan. Xiva xonligida asosiy soliq solg'ut deb atalgan.", "Hunarmandchilik rivojlangan, masalan Marg'ilonda atlas to'qilgan. AQShdagi fuqarolar urushi (1861-1865) tufayli Rossiya to'qimachilik sanoatida paxta taqchilligi yuzaga kelgan."]},
+  {"h": "Ta'lim", "p": ["Madrasalar mudarris, imom, qozi, mirza kabi mutaxassislarni tayyorlagan. Maktabda avval «Haftiyak», keyin «Chor-kitob» o'qilgan.", "Madrasa va maktablar vaqf mulki hisobidan moliyalashtirilgan."]},
+  {"h": "Angliya va Rossiya manfaatlari", "p": ["1825-yilda Angliya M. Murkroftni Buxoroga yuborgan. 1842-yilda Ost-Indiya kompaniyasi vakillari Stoddart va Konnoli amir tomonidan qatl etilgan.", "1847-yilda Sirdaryo Orolga quyiladigan joyda Raim qal'asi bunyod etilgan. 1855-yilda Amudaryoning janubidagi hududlar Afg'oniston viloyatiga aylantirilgan."]},
+  {"h": "Toshkentning egallanishi", "p": ["Oqmachit qal'asi 1853-yilda egallanib, Perovskiy forti deb atalgan. Himoyachilar 20 kun qarshilik ko'rsatgan.", "1864-yil kuzida Chimkent egallangan. 1-oktyabrda Chernyayev Toshkentga birinchi hujumda chekinishga majbur bo'lgan.", "1865-yil aprel oxirida Niyozbek qal'asi olingan, iyunda Toshkent egallangan. Qo'qon amirlashkari Aliquli halok bo'lgan."]},
+  {"h": "General-gubernatorlik", "p": ["1865-yilda Muvaqqat Nizomga ko'ra Turkiston viloyati tashkil etilgan. 1867-yilda Turkiston general-gubernatorligi va harbiy okrugi tuzilgan, markazi Toshkent bo'lgan.", "Birinchi general-gubernator fon Kaufman edi."]},
+  {"h": "Vassallik va Qo'qonning tugatilishi", "p": ["1866-yil 8-mayda Yerjar yaqinida amir qo'shini mag'lub bo'lgan. 1868-yil 23-iyunda Kaufman va amir Muzaffar Buxoroni Rossiya protektoratiga aylantirgan shartnomani imzolagan.", "1873-yil 12-avgustda Gandimiyonda Xiva xoni Muhammad Rahimxon II shartnoma imzolagan. Xiva 20 yil davomida 2 million 200 ming rubl tovon to'lashi belgilangan.", "1876-yil fevralda Qo'qon xonligi tugatilib, Farg'ona viloyati tashkil etilgan."]}
+ ],
+ "dates": [
+  {"y": 1825, "t": "Angliya M. Murkroftni Buxoroga yubordi"},
+  {"y": 1842, "t": "Stoddart va Konnoli Buxoro amiri tomonidan qatl etildi"},
+  {"y": 1847, "t": "Sirdaryo quyi oqimida Raim qal'asi bunyod etildi"},
+  {"y": 1853, "t": "Oqmachit egallanib, Perovskiy forti deb ataldi"},
+  {"y": 1865, "t": "Toshkent egallandi, Turkiston viloyati tashkil etildi"},
+  {"y": 1866, "t": "Yerjar yaqinida amir qo'shini mag'lub bo'ldi"},
+  {"y": 1867, "t": "Turkiston general-gubernatorligi va harbiy okrugi tuzildi"},
+  {"y": 1868, "t": "Buxoro amirligi Rossiya protektoratiga aylantirildi"},
+  {"y": 1873, "t": "Gandimiyon shartnomasi imzolandi"},
+  {"y": 1876, "t": "Qo'qon xonligi tugatildi, Farg'ona viloyati tashkil etildi"}
+ ],
+ "people": [
+  {"n": "M. Chernyayev", "d": "Toshkentni egallagan rus qo'mondoni, Turkiston viloyatining gubernatori."},
+  {"n": "Aliquli", "d": "Qo'qon xonining amirlashkari. Uning halok bo'lishi Toshkent himoyachilarini sarosimaga solgan."},
+  {"n": "Fon Kaufman", "d": "Turkiston general-gubernatori. Buxoro amiri bilan shartnoma imzolagan, Xivaga yurishga rahbarlik qilgan."},
+  {"n": "Muzaffar", "d": "Buxoro amiri. 1868-yilda Kaufman bilan protektorat shartnomasini imzolagan."},
+  {"n": "Muhammad Rahimxon II", "d": "Xiva xoni. 1873-yilda Gandimiyon shartnomasini imzolagan."},
+  {"n": "Nasriddinbek", "d": "Qo'qon xoni. 1875-yilda Rossiya bilan shartnoma imzolagan."},
+  {"n": "Po'latxon", "d": "1873-1876-yillardagi qo'zg'olon rahbari. Kitobda soxta xon deb atalgan."},
+  {"n": "P. Lessar", "d": "Rossiyaning Buxoro amirligidagi birinchi vakili."}
+ ],
+ "terms": [
+  {"n": "Agrar", "d": "Yerga, dalaga oid. Qishloq xo'jaligi mahsuloti ustun bo'lgan hudud yoki aholiga nisbatan aytiladi."},
+  {"n": "Solg'ut", "d": "Xiva xonligidagi asosiy soliqning nomi."},
+  {"n": "Xiroj", "d": "Hosilning bir qismi tarzida to'lanadigan yer solig'i."},
+  {"n": "Amirlashkar", "d": "Qo'qon xonligidagi eng yuqori harbiy lavozim."},
+  {"n": "Chor-kitob", "d": "«To'rt kitob» deb izohlangan maktab kitobi. «Haftiyak»dan keyin o'qilgan."},
+  {"n": "Muvaqqat Nizom", "d": "1865-yilda qabul qilinib, Turkiston viloyatini tashkil etgan hujjat."},
+  {"n": "Tovon (kontributsiya)", "d": "Bosqinchi talab qilgan to'lov."},
+  {"n": "Bo'lib tashla va hukmronlik qil", "d": "Mustamlakachilar xonliklarning birlashishiga yo'l qo'ymaslik uchun tayangan tamoyil."}
+ ],
+ "q": [
+  {"id": "u10-01-01", "t": "s", "c": "S", "d": 1, "pg": 8, "q": "Qo'qon xonligi qaysi asrning boshlarida tashkil topgan?", "o": ["XVI asr", "XVII asr", "XVIII asr", "XIX asr"], "a": 2, "e": "Darslikka ko'ra Qo'qon xonligi XVIII asr boshlarida tashkil topgan."},
+  {"id": "u10-01-02", "t": "s", "c": "S", "d": 1, "pg": 10, "q": "Buxoro amirligida qaysi sulola hukmronlik qilgan?", "o": ["Minglar", "Mang'itlar", "Qo'ng'irotlar", "Shayboniylar"], "a": 1, "e": "Buxoroda mang'itlar sulolasi, Xivada qo'ng'irotlar, Qo'qonda minglar sulolasi hukmronlik qilgan."},
+  {"id": "u10-01-03", "t": "s", "c": "I", "d": 1, "pg": 13, "q": "Darslikka ko'ra, Xiva xonligidagi asosiy soliq qanday atalgan?", "o": ["Xiroj", "Zakot", "Tanobona", "Solg'ut"], "a": 3, "e": "Xiva xonligida asosiy soliq solg'ut deb atalgan."},
+  {"id": "u10-01-04", "t": "s", "c": "S", "d": 2, "pg": 17, "q": "Ost-Indiya kompaniyasi vakillari Stoddart va Konnoli qaysi yili Buxoro amiri tomonidan qatl etilgan?", "o": ["1825-yil", "1832-yil", "1842-yil", "1855-yil"], "a": 2, "e": "Stoddart va Konnoli 1842-yilda qatl etilgan. 1825-yilda esa Murkroft yuborilgan."},
+  {"id": "u10-01-05", "t": "s", "c": "S", "d": 2, "pg": 19, "q": "Oqmachit qal'asi himoyachilari necha kun davomida qarshilik ko'rsatgan?", "o": ["10 kun", "20 kun", "40 kun", "60 kun"], "a": 1, "e": "Himoyachilar 20 kun qarshilik ko'rsatgan, so'ng qal'a egallangan."},
+  {"id": "u10-01-06", "t": "s", "c": "S", "d": 2, "pg": 21, "q": "Chernyayevning 1864-yil 1-oktyabrdagi Toshkentga birinchi hujumi qanday yakunlandi?", "o": ["Shahar egallandi", "Shahar o'z ixtiyori bilan taslim bo'ldi", "Qal'a to'plardan o'qqa tutilib vayron qilindi", "Chernyayev Chimkentga chekinishga majbur bo'ldi"], "a": 3, "e": "Birinchi hujum muvaffaqiyatsiz tugab, Chernyayev Chimkentga chekingan. Shahar 1865-yil iyunda olingan."},
+  {"id": "u10-01-07", "t": "s", "c": "S", "d": 2, "pg": 22, "q": "1865-yilda qaysi hujjat asosida Turkiston viloyati tashkil etildi?", "o": ["Muvaqqat Nizom", "Gandimiyon shartnomasi", "Zirabuloq shartnomasi", "Shahar nizomi"], "a": 0, "e": "Turkiston viloyati 1865-yilda Muvaqqat Nizomga ko'ra tashkil etilgan."},
+  {"id": "u10-01-08", "t": "s", "c": "S", "d": 1, "pg": 25, "q": "Turkiston general-gubernatorligining markazi qaysi shahar etib belgilandi?", "o": ["Samarqand", "Verniy", "Toshkent", "Qo'qon"], "a": 2, "e": "General-gubernatorlikning markazi Toshkent bo'lgan."},
+  {"id": "u10-01-09", "t": "s", "c": "S", "d": 2, "pg": 26, "q": "1866-yil 8-mayda Rossiya va Buxoro qo'shinlari qaysi qishloq yaqinida to'qnashgan?", "o": ["Zirabuloq", "Yerjar", "Gandimiyon", "Cho'ponota"], "a": 1, "e": "Yerjar qishlog'i yaqinidagi jangda amir qo'shini mag'lub bo'lgan."},
+  {"id": "u10-01-10", "t": "s", "c": "I", "d": 2, "pg": 29, "q": "Gandimiyon shartnomasiga ko'ra Xiva xonligi qancha tovon to'lashi belgilandi?", "o": ["10 yil davomida 1 million rubl", "5 yil davomida 100 ming rubl", "30 yil davomida 3 million rubl", "20 yil davomida 2 million 200 ming rubl"], "a": 3, "e": "Xiva 20 yil davomida 2 million 200 ming rubl tovon to'lashi shart qilingan."},
+  {"id": "u10-01-11", "t": "s", "c": "S", "d": 2, "pg": 30, "q": "1876-yil fevralda Po'latxon qo'zg'olonidan so'ng Qo'qon xonligi taqdiri nima bo'ldi?", "o": ["Qo'qon xonligi tugatilib, Farg'ona viloyati tuzildi", "Qo'qon xonligi protektoratga aylantirilib, saqlab qolindi", "Qo'qon xonligi Buxoro amirligi tarkibiga kiritildi", "Qo'qon xonligi Turkiston harbiy okrugidan ajratildi"], "a": 0, "e": "Qo'qon xonligi tugatilib, uning o'rnida Farg'ona viloyati tashkil etilgan."},
+  {"id": "u10-01-12", "t": "s", "c": "M", "d": 1, "pg": 16, "q": "Maktabda o'quvchilar qaysi kitobni o'qib bo'lgach, «Chor-kitob»ni o'qigan?", "o": ["Haftiyak", "Hidoya", "Avesto", "Zafarnoma"], "a": 0, "e": "O'quvchilar avval «Haftiyak»ni, keyin «Chor-kitob»ni o'qigan."},
+  {"id": "u10-01-13", "t": "s", "c": "M", "d": 1, "pg": 16, "q": "Madrasa va maktablar qaysi mulk hisobidan moliyalashtirilgan?", "o": ["Vaqf mulki", "Davlat xazinasi", "Savdo bojlari", "Xon jamg'armasi"], "a": 0, "e": "Madrasa va maktablar vaqf mulkidan moliyalashtirilgan."},
+  {"id": "u10-01-14", "t": "s", "c": "I", "d": 2, "pg": 15, "q": "Rossiya to'qimachilik sanoatida paxta taqchilligi yuzaga kelishiga qaysi voqea sabab bo'lgan?", "o": ["Qrim urushi", "Xiva yurishi", "AQShdagi fuqarolar urushi", "Turkiston qo'zg'oloni"], "a": 2, "e": "AQShdagi fuqarolar urushi (1861-1865) tufayli Rossiyada paxta taqchil bo'lgan."},
+  {"id": "u10-01-15", "t": "m", "c": "S", "d": 2, "pg": 25, "q": "Yillarni voqealar bilan mos keltiring.", "l": ["1853-yil", "1865-yil", "1867-yil", "1868-yil"], "r": ["Toshkent egallandi", "Oqmachit qal'asi egallandi", "Turkiston general-gubernatorligi tuzildi", "Buxoro Rossiya protektoratiga aylantirildi", "Xiva xoni Gandimiyon shartnomasini imzoladi", "Qo'qon xonligi tugatildi"], "a": [1, 0, 2, 3], "e": "Oqmachit 1853-yilda, Toshkent 1865-yilda egallangan. General-gubernatorlik 1867-yilda tuzilgan, Buxoro 1868-yilda protektoratga aylangan."},
+  {"id": "u10-01-16", "t": "m", "c": "S", "d": 2, "pg": 29, "q": "Shaxslarni ularning lavozimi bilan mos keltiring.", "l": ["Kaufman", "Muzaffar", "Nasriddinbek", "Muhammad Rahimxon II"], "r": ["Xiva xoni", "Qo'qon xoni", "Buxoro amiri", "Turkiston general-gubernatori", "Toshkentni egallagan qo'mondon", "Qo'qon xonining amirlashkari"], "a": [3, 2, 1, 0], "e": "Kaufman general-gubernator, Muzaffar Buxoro amiri, Nasriddinbek Qo'qon xoni, Muhammad Rahimxon II Xiva xoni edi."},
+  {"id": "u10-01-17", "t": "o", "c": "S", "d": 1, "pg": 19, "q": "Rossiyaning harbiy yurishi haqida savollarga javob yozing.", "p": [{"q": "Toshkentni 1865-yilda egallagan rus qo'mondonining familiyasini yozing.", "k": ["Chernyayev", "M. Chernyayev", "Chernyaev"]}, {"q": "Egallangan Oqmachit qal'asiga kimning nomi berilgan?", "k": ["Perovskiy", "Perovskiy forti"]}], "e": "Toshkentni Chernyayev egallagan. Oqmachit qal'asi Perovskiy forti deb nomlangan."},
+  {"id": "u10-01-18", "t": "o", "c": "S", "d": 2, "pg": 8, "q": "Xonliklarni boshqargan sulolalar haqida javob yozing.", "p": [{"q": "Xiva xonligini boshqargan sulola nomini yozing.", "k": ["Qo'ng'irot", "Qo'ng'irotlar", "Qo'ng'irotlar sulolasi"]}, {"q": "Qo'qon xonligini boshqargan sulola nomini yozing.", "k": ["Ming", "Minglar", "Minglar sulolasi"]}], "e": "Xivada qo'ng'irotlar, Qo'qonda minglar sulolasi hukmronlik qilgan."},
+  {"id": "u10-01-19", "t": "o", "c": "S", "d": 3, "pg": 28, "q": "Rossiya va xonliklar munosabatlari haqida javob yozing.", "p": [{"q": "1873-yilgi shartnomadan keyin Buxoro amirligidagi birinchi rus vakili kim bo'lgan?", "k": ["Lessar", "P. Lessar"]}, {"q": "Qo'qon xoni Nasriddinbek Rossiya bilan shartnomani qaysi yili imzolagan?", "k": ["1875", "1875-yil"]}], "e": "Birinchi vakil P. Lessar edi. Nasriddinbek shartnomani 1875-yil 22-sentyabrda imzolagan."}
+ ]
+}

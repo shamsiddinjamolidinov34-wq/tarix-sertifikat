@@ -1,0 +1,65 @@
+{
+ "id": "u10-05", "book": "u10", "part": "U", "period": "modern", "order": 5,
+ "title": "Jadidchilik harakati, ilm-fan va madaniyat",
+ "src": "10-sinf O'zbekiston tarixi (2022), 11-13-mavzular, 66-89-betlar",
+ "lesson": [
+  {"h": "Jadidchilikning paydo bo'lishi", "p": ["«Jadid» so'zi arabcha bo'lib, «yangi» degan ma'noni anglatadi. XIX asr oxirlarida jadidchilik harakati yuzaga kelib, yangi usul maktablari tashkil qilina boshlagan.", "Jadidlar ta'limni rivojlantirish orqali mustaqillikka erishish mumkinligi g'oyasini ilgari surgan. Harakatning asoschisi Ismoil G'aspirali (1851-1914) hisoblanadi. Uning «Tarjimon» gazetasi g'oyalar yoyilishida muhim o'rin tutgan."]},
+  {"h": "Yangi usul maktablari", "p": ["1893-yilda G'aspirali Toshkent, Samarqand va Buxoroga kelgan. Buxoroda birinchi yangi usul maktabi shu yili ishlay boshlagan.", "1898-yilda Qo'qonda Salohiddin domla ikkinchi jadid maktabini ochgan. 1899-yilda Andijonda Shamsiddin domla, Toshkentda Mannon qori maktab ochgan. 1909-yildan yangi usul maktabini ochish uchun maxsus ruxsatnoma olish belgilangan."]},
+  {"h": "Turkiston, Buxoro va Xiva jadidlari", "p": ["Turkiston jadidchiligi asosan ziyolilardan iborat bo'lgan. Buxoro jadidchiligi og'ir sharoitda paydo bo'lib, mutaassib mullalar qarshiligiga uchragan. 1910-yildan Buxoroda siyosiy tashkilot sifatida shakllana boshlagan.", "Xiva jadidchiligining o'ng oqimi Bosh vazir Islomxo'ja boshchiligida xon hokimiyatini saqlab, islohot o'tkazmoqchi bo'lgan. So'l oqim Bobooxun Salimov rahbarligida xalqning siyosiy faolligiga erishmoqchi bo'lgan. 1917-yilga kelib Turkiston jadidchiligi siyosiy harakatga aylangan."]},
+  {"h": "Jadid namoyandalari", "p": ["Mahmudxo'ja Behbudiy «O'rta Osiyo jadidlarining otasi» deb tan olingan. Otasi sharafiga «Behbudiya kutubxonasi» tashkil qilingan.", "Munavvarqori Abdurashidxonov (1878-1931) jadid maktablari ochilishining tashabbuskori, milliy gazeta va jurnallarning asoschisi bo'lgan. Abdulla Avloniy 1878-yilda Toshkentda tug'ilgan, 1907-yilda «Shuhrat» gazetasiga asos solgan va «Turon» teatri truppasini tashkil etgan."]},
+  {"h": "Ta'lim va xayriya", "p": ["1908-yilda Buxoroda «Tarbiyai atfol» jamiyati tashkil etilgan. U 1911-yilda 15 nafar, 1912-yilda 30 nafar talabani Turkiyaga o'qishga yuborgan.", "Andijonlik Mirkomil Mirmo'minboyev talabalarni o'qitish uchun katta mablag' ajratgan. Ubaydullaxo'ja birinchi oliy ma'lumotli o'zbek advokati bo'lib, Lev Tolstoy bilan yozishgan."]},
+  {"h": "Ilm-fan va madaniyat", "p": ["1870-yilda Toshkentda Turkiston xalq kutubxonasi, 1876-yilda Turkiston muzeyi tashkil etilgan. Mulla Olim Mahdum hoji «Tarixi Turkiston» asarini yozgan.", "1908-yilda Samarqandda Ulug'bek rasadxonasi binosining qoldiqlari topilgan."]},
+  {"h": "Adabiyot va teatr", "p": ["Muqimiy, Furqat, Zavqiy va Anbar otin xalq shoirlari sifatida tanilgan. Behbudiyning «Padarkush» pyesasi ota-bola munosabati masalasini ko'targan.", "XX asr boshlarida Turkiston shaharlarida jadid teatrlari tashkil etilgan."]}
+ ],
+ "dates": [
+  {"y": 1870, "t": "Toshkentda Turkiston xalq kutubxonasi tashkil etildi"},
+  {"y": 1876, "t": "Toshkentda Turkiston muzeyi tashkil etildi"},
+  {"y": 1893, "t": "G'aspirali Turkistonga keldi, Buxoroda birinchi yangi usul maktabi ochildi"},
+  {"y": 1898, "t": "Qo'qonda Salohiddin domla ikkinchi jadid maktabini ochdi"},
+  {"y": 1899, "t": "Andijonda Shamsiddin domla va Toshkentda Mannon qori maktab ochdi"},
+  {"y": 1907, "t": "Avloniy «Shuhrat» gazetasiga asos soldi"},
+  {"y": 1908, "t": "Buxoroda «Tarbiyai atfol» jamiyati tashkil etildi"},
+  {"y": 1909, "t": "Yangi usul maktabi ochish uchun ruxsatnoma olish belgilandi"},
+  {"y": 1910, "t": "Buxoroda jadidchilik siyosiy tashkilot sifatida shakllana boshladi"},
+  {"y": 1917, "t": "Turkiston jadidchiligi siyosiy harakatga aylandi"}
+ ],
+ "people": [
+  {"n": "Ismoil G'aspirali (1851-1914)", "d": "Turkiy xalqlar o'rtasida yoyilgan jadidchilik harakatining asoschisi."},
+  {"n": "Mahmudxo'ja Behbudiy (1875-1919)", "d": "O'rta Osiyo jadidlarining otasi, «Padarkush» pyesasi muallifi."},
+  {"n": "Munavvarqori Abdurashidxonov (1878-1931)", "d": "Jadid maktablari tashabbuskori, milliy gazeta va jurnallar asoschisi."},
+  {"n": "Abdulla Avloniy", "d": "Ma'rifatparvar, «Shuhrat» gazetasi asoschisi, «Turon» teatri truppasini tuzgan."},
+  {"n": "Islomxo'ja", "d": "Bosh vazir, Xiva jadidchiligining o'ng oqimi rahbari."},
+  {"n": "Bobooxun Salimov", "d": "Xiva jadidchiligining so'l oqimi rahbari."},
+  {"n": "Ubaydullaxo'ja", "d": "Birinchi oliy ma'lumotli o'zbek advokati."},
+  {"n": "Mirkomil Mirmo'minboyev", "d": "Andijonlik homiy, talabalarni o'qitish uchun mablag' ajratgan."}
+ ],
+ "terms": [
+  {"n": "Jadid", "d": "Arabcha «yangi» degan ma'noni bildiradi."},
+  {"n": "Yangi usul maktabi", "d": "Jadidlar ochgan, zamonaviy usulda o'qitiladigan maktab."},
+  {"n": "«Tarjimon»", "d": "G'aspirali nashr etgan gazeta. Jadid g'oyalarini yoygan."},
+  {"n": "«Tarbiyai atfol»", "d": "1908-yilda Buxoroda tashkil etilgan jamiyat. Talabalarni Turkiyaga yuborgan."},
+  {"n": "«Behbudiya kutubxonasi»", "d": "Behbudiyning otasi sharafiga tashkil etilgan kutubxona."},
+  {"n": "Delegat", "d": "Lotincha «yuborgan». Tashkilot tomonidan vakolatli qilib yuborilgan vakil."},
+  {"n": "Federatsiya", "d": "Davlatlarning yagona ittifoqqa birlashuvi."}
+ ],
+ "q": [
+  {"id": "u10-05-01", "t": "s", "c": "M", "d": 1, "pg": 67, "q": "«Jadid» so'zi qaysi tildan olingan va nimani anglatadi?", "o": ["Fors tilidan, «qadim» ma'nosida", "Arab tilidan, «yangi» ma'nosida", "Turk tilidan, «ma'rifat» ma'nosida", "Rus tilidan, «islohot» ma'nosida"], "a": 1, "e": "«Jadid» arab tilidan olingan bo'lib, «yangi» degan ma'noni anglatadi."},
+  {"id": "u10-05-02", "t": "s", "c": "M", "d": 2, "pg": 69, "q": "Jadidchilik g'oyalarining keng yoyilishida qaysi gazeta muhim o'rin tutgan?", "o": ["«Tarjimon»", "«Shuhrat»", "«Sadoyi Turkiston»", "«Turkiston viloyati gazetasi»"], "a": 0, "e": "G'aspiralining «Tarjimon» gazetasi jadid g'oyalarini yoygan."},
+  {"id": "u10-05-03", "t": "s", "c": "M", "d": 2, "pg": 69, "q": "G'aspiralining 1893-yildagi tashrifi qaysi shaharlarga bo'lgan?", "o": ["Qo'qon, Andijon va Namangan", "Xiva, Urganch va Nukus", "Jizzax, Xo'jand va Farg'ona", "Toshkent, Samarqand va Buxoro"], "a": 3, "e": "G'aspirali 1893-yilda Toshkent, Samarqand va Buxoroga kelgan."},
+  {"id": "u10-05-04", "t": "s", "c": "M", "d": 3, "pg": 69, "q": "Buxoro amirligida birinchi yangi usul maktabi qaysi yili faoliyat ko'rsata boshlagan?", "o": ["1898-yil", "1893-yil", "1899-yil", "1909-yil"], "a": 1, "e": "Buxoroda birinchi yangi usul maktabi 1893-yilda ochilgan."},
+  {"id": "u10-05-05", "t": "s", "c": "M", "d": 2, "pg": 71, "q": "1898-yilda Qo'qonda ikkinchi jadid maktabini kim ochgan?", "o": ["Shamsiddin domla", "Mannon qori", "Salohiddin domla", "Behbudiy"], "a": 2, "e": "Qo'qonda ikkinchi jadid maktabini Salohiddin domla ochgan."},
+  {"id": "u10-05-06", "t": "s", "c": "S", "d": 2, "pg": 71, "q": "1909-yildan yangi usul maktablarini ochish uchun nima belgilangan?", "o": ["Soliqdan ozod etish", "Davlat ta'minotiga o'tkazish", "Faqat madrasalar qoshida ochish", "Maxsus ruxsatnoma olish"], "a": 3, "e": "1909-yildan yangi usul maktabi ochish uchun maxsus ruxsatnoma olinishi belgilangan."},
+  {"id": "u10-05-07", "t": "s", "c": "S", "d": 2, "pg": 69, "q": "1910-yildan Buxoroda jadidchilik harakati qanday shaklda shakllana boshlagan?", "o": ["Siyosiy tashkilot sifatida", "Savdo uyushmasi sifatida", "Diniy tariqat sifatida", "Hunarmandlar sexi sifatida"], "a": 0, "e": "1910-yildan Buxoro jadidchiligi siyosiy tashkilot sifatida shakllana boshlagan."},
+  {"id": "u10-05-08", "t": "s", "c": "S", "d": 3, "pg": 69, "q": "Xiva jadidchiligining o'ng oqimi kim boshchiligida xon hokimiyatini saqlab, islohot o'tkazmoqchi bo'lgan?", "o": ["Bobooxun Salimov", "Bosh vazir Islomxo'ja", "Mahmudxo'ja Behbudiy", "Munavvarqori"], "a": 1, "e": "O'ng oqimga Bosh vazir Islomxo'ja boshchilik qilgan. So'l oqim rahbari Bobooxun Salimov edi."},
+  {"id": "u10-05-09", "t": "s", "c": "S", "d": 2, "pg": 79, "q": "Turkiston jadidchiligi qaysi yilga kelib siyosiy harakatga aylangan?", "o": ["1905-yil", "1910-yil", "1917-yil", "1909-yil"], "a": 2, "e": "1917-yilga kelib Turkiston jadidchiligi siyosiy harakatga aylangan."},
+  {"id": "u10-05-10", "t": "s", "c": "M", "d": 2, "pg": 75, "q": "1908-yilda Buxoroda tashkil etilib, 1911-yilda 15 nafar talabani Turkiyaga yuborgan jamiyat qaysi?", "o": ["«Fuqaho jamiyati»", "«Sho'royi islomiya»", "«Behbudiya»", "«Tarbiyai atfol»"], "a": 3, "e": "Buxorodagi «Tarbiyai atfol» jamiyati talabalarni Turkiyaga o'qishga yuborgan."},
+  {"id": "u10-05-11", "t": "s", "c": "M", "d": 2, "pg": 80, "q": "Toshkentda Turkiston muzeyi qaysi yili tashkil etilgan?", "o": ["1870-yil", "1876-yil", "1884-yil", "1898-yil"], "a": 1, "e": "Turkiston muzeyi 1876-yilda tashkil etilgan. 1870-yilda xalq kutubxonasi ochilgan."},
+  {"id": "u10-05-12", "t": "s", "c": "I", "d": 2, "pg": 75, "q": "Andijonlik Mirkomil Mirmo'minboyev katta mablag'ni nima uchun ajratgan?", "o": ["Masjid qurish uchun", "Temiryo'l qurilishi uchun", "Qo'shin saqlash uchun", "Talabalarni o'qitish uchun"], "a": 3, "e": "U talabalarni o'qitish uchun katta mablag' ajratgan."},
+  {"id": "u10-05-13", "t": "s", "c": "M", "d": 3, "pg": 78, "q": "Ubaydullaxo'ja qaysi buyuk rus yozuvchisi bilan yozishmalar olib borgan?", "o": ["Fyodor Dostoyevskiy", "Anton Chexov", "Lev Tolstoy", "Aleksandr Pushkin"], "a": 2, "e": "Ubaydullaxo'ja Lev Tolstoy bilan yozishgan."},
+  {"id": "u10-05-14", "t": "s", "c": "M", "d": 2, "pg": 81, "q": "1908-yilda Samarqandda nima topilgan?", "o": ["Ulug'bek rasadxonasi binosining qoldiqlari", "Shohizinda majmuasi", "Registon peshtoqi", "Go'ri Amir sag'anasi"], "a": 0, "e": "1908-yilda Ulug'bek rasadxonasi binosining qoldiqlari va asboblarining bir qismi topilgan."},
+  {"id": "u10-05-15", "t": "m", "c": "M", "d": 2, "pg": 74, "q": "Jadid namoyandalarini ularning faoliyati bilan mos keltiring.", "l": ["Ismoil G'aspirali", "Mahmudxo'ja Behbudiy", "Munavvarqori Abdurashidxonov", "Abdulla Avloniy"], "r": ["Turkiy xalqlar jadidchiligining asoschisi", "O'rta Osiyo jadidlarining otasi", "Milliy gazeta va jurnallarning asoschisi, muharriri", "«Turon» teatri truppasini tashkil etgan", "Xiva xonligining bosh vaziri", "Birinchi oliy ma'lumotli o'zbek advokati"], "a": [0, 1, 2, 3], "e": "G'aspirali harakat asoschisi, Behbudiy jadidlarning otasi, Munavvarqori matbuot asoschisi, Avloniy «Turon» truppasini tuzgan."},
+  {"id": "u10-05-16", "t": "o", "c": "S", "d": 3, "pg": 69, "q": "Jadid maktablari va Xiva jadidlari haqida javob yozing.", "p": [{"q": "Xiva jadidchiligining so'l oqimiga kim rahbarlik qilgan?", "k": ["Bobooxun Salimov", "Salimov"]}, {"q": "1899-yilda Toshkentda jadid maktabini kim ochgan?", "k": ["Mannon qori", "Mannonqori"]}], "e": "So'l oqim rahbari Bobooxun Salimov, Toshkentdagi maktab ochuvchi Mannon qori edi."},
+  {"id": "u10-05-17", "t": "o", "c": "M", "d": 3, "pg": 84, "q": "Kutubxonalar haqida javob yozing.", "p": [{"q": "Toshkentda 1870-yilda qaysi muassasa tashkil etilgan?", "k": ["Turkiston xalq kutubxonasi", "Xalq kutubxonasi", "Kutubxona"]}, {"q": "«Behbudiya kutubxonasi» kimning sharafiga nomlangan?", "k": ["Otasi", "Behbudiyning otasi", "Otasi sharafiga"]}], "e": "1870-yilda Turkiston xalq kutubxonasi ochilgan. «Behbudiya kutubxonasi» Behbudiyning otasi sharafiga nomlangan."},
+  {"id": "u10-05-18", "t": "o", "c": "M", "d": 2, "pg": 83, "q": "Behbudiy va Avloniy asarlari haqida javob yozing.", "p": [{"q": "Behbudiyning ota-bola munosabati haqidagi pyesasi nomini yozing.", "k": ["Padarkush"]}, {"q": "Avloniy 1907-yilda qaysi gazetaga asos solgan?", "k": ["Shuhrat", "«Shuhrat»"]}], "e": "Behbudiyning pyesasi «Padarkush», Avloniy asos solgan gazeta «Shuhrat» edi."}
+ ]
+}

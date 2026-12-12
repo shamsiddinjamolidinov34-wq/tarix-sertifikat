@@ -1,0 +1,73 @@
+{
+ "id": "u10-07", "book": "u10", "part": "U", "period": "newest", "order": 7,
+ "title": "Sovet hokimiyatining o'rnatilishi, istiqlolchilik harakati, chegaralanish va O'zbekiston SSR",
+ "src": "10-sinf O'zbekiston tarixi (2022), 18-21-mavzular, 105-125-betlar",
+ "lesson": [
+  {"h": "Turkiston ASSRning tuzilishi", "p": ["1918-yil 30-aprelda qabul qilingan Nizomga ko'ra RSFSR tarkibida Turkiston ASSR tuzilgan. Buxoro va Xiva uning tarkibiga kirmagan.", "Turkiston Markaziy Ijroiya Komiteti va Xalq Komissarlari Soveti tuzilgan. Bolshevik P. Kobozev O'rta Osiyo favqulodda komissari sifatida Toshkentga yuborilgan. Moskva Turkiston komissiyasini tuzib, muhim masalalarni uning roziligi bilan hal etgan."]},
+  {"h": "Harbiy kommunizm va NEP", "p": ["1918-1920-yillar «harbiy kommunizm» davri deb atalgan. Butun sanoat davlat qo'lida jamlangan, dehqonlar ortiqcha mahsulotni davlatga topshirgan (oziq-ovqat razvyorstkasi). Mehnatga yaroqli aholi majburiy mehnatga jalb qilingan.", "1921-yil ko'klamiga kelib iqtisodiy munosabatlar o'zgargan. Yangi iqtisodiy siyosat (NEP) ishlab chiqaruvchiga, avvalo dehqonlarga, bir qadar erkinlik bergan."]},
+  {"h": "Yer-suv islohoti", "p": ["Xususiy mulkni tugatish maqsadida O'rta Osiyoda yer-suv islohoti o'tkazilgan. Yer tuzish jamg'armasiga 1 722 626 desyatina yer qo'shilgan. Mahalliy aholiga esa ekin va yaylovlar uchun faqat 600 000 desyatina yer ajratilgan.", "Xususiy mulkni tugatish 1921-1922-yillardan boshlangan."]},
+  {"h": "Istiqlolchilik harakati", "p": ["Sovet hokimiyatiga qarshi kurash 1918-yil fevral oxirlarida boshlangan. Harakatning bosh g'oyasi Turkiston mustaqilligi edi. U 1918-1935-yillargacha davom etgan.", "1919-yil 12-oktyabrda Ergashtom ovulida Farg'ona muvaqqat muxtoriyat hukumati tuzilgan. Madaminbek hukumat boshlig'i va qo'shinning Oliy bosh qo'mondoni bo'lgan. Yetakchilar orasida Katta Ergash, Kichik Ergash, Shermuhammadbek, Ibrohimbek, Fuzayl Maxsum bor edi.", "1920-yil 6-martda Skobelev shahrida yarash bitimi imzolangan. Madaminbek 1920-yil mayda o'ldirilgan."]},
+  {"h": "Buxoro va Xorazmdagi kurash", "p": ["Sobiq amir Olimxon 1920-yil sentyabrda Sharqiy Buxoroga kelib kurashga rahbarlik qilgan, 1921-yil martda Afg'onistonga o'tgan. Turk generali Anvar Posho 1922-yil avgustda Obidara qishlog'ida halok bo'lgan.", "Mulla Abdulqahhor 1924-yil oxirida Qizilqumda halok bo'lgan. Junaydxon 1924-yil 17-iyunda Hirotga yetib kelgan."]},
+  {"h": "Harakatning mag'lubiyati", "p": ["1924-yil kuzida chegaralanish o'tkazilib, qurolli kurashning birinchi davri yakunlangan. Ikkinchi davr 1925-1935-yillarda davom etgan. 1935-yilga kelib harakat mag'lubiyatga uchragan.", "Harakatning zaif tomoni yagona markaz ostida to'liq birlasha olmaganligida edi. Sovet davrida harakat vakillari «bosmachilar» deb atalgan. M. Frunze bu kurash «o'ziga xos dushman bilan kurash demakdir» deb yozgan."]},
+  {"h": "Milliy-hududiy chegaralanish", "p": ["Turor Risqulov boshchiligidagi milliy kommunistlar 1920-yilda turkiy xalqlar birligini ilgari surgan. Markaz bu g'oyani «panturkizm» va «panislomizm» deb baholagan.", "1924-yil 12-iyunda RKP(b) MK Siyosiy byurosi Stalin taklifi bilan O'rta Osiyo respublikalarini chegaralash haqida qaror qabul qilgan. 27-oktyabrda SSSR MIK III sessiyasi O'rta Osiyoda milliy respublikalar tuzish haqida qaror chiqargan. Turkiston ASSR, BXSR va XXSR o'rnida oltita milliy davlat birlashmasi tashkil etilgan."]},
+  {"h": "O'zbekiston SSRning tashkil topishi", "p": ["O'zbekiston SSR 1925-yil fevralda Buxoroda bo'lgan ta'sis qurultoyida tashkil etilgan. Fayzulla Xo'jayev Xalq Komissarlari Soveti raisi, Yo'ldosh Oxunboboyev Markaziy Ijroiya Qo'mitasi raisi bo'lgan.", "Poytaxt avval Buxoro, 1925-yil apreldan Samarqand bo'lgan. 1930-yil 20-sentyabrda Toshkentga ko'chirilgan. 1927-yil 30-martda O'zSSRning birinchi Konstitutsiyasi qabul qilingan.", "1929-yil 16-oktyabrda Tojikiston ASSR o'rniga Tojikiston SSR tashkil topgan. 1936-yil 5-dekabrda Qoraqalpog'iston ASSR O'zSSR tarkibiga kiritilgan."]}
+ ],
+ "dates": [
+  {"y": 1918, "t": "Nizom qabul qilinib, Turkiston ASSR tuzildi (30-aprel)"},
+  {"y": 1919, "t": "Farg'ona muvaqqat muxtoriyat hukumati tuzildi (12-oktyabr)"},
+  {"y": 1920, "t": "Skobelev shahrida yarash bitimi imzolandi (6-mart)"},
+  {"y": 1921, "t": "NEP asosida iqtisodiy o'zgarishlar boshlandi"},
+  {"y": 1924, "t": "SSSR MIK III sessiyasi milliy respublikalar tuzish haqida qaror qabul qildi (27-oktyabr)"},
+  {"y": 1925, "t": "Buxoroda O'zbekiston SSRning ta'sis qurultoyi bo'ldi"},
+  {"y": 1927, "t": "O'zSSRning birinchi Konstitutsiyasi qabul qilindi (30-mart)"},
+  {"y": 1929, "t": "Tojikiston SSR tashkil topdi (16-oktyabr)"},
+  {"y": 1930, "t": "Poytaxt Samarqanddan Toshkentga ko'chirildi (20-sentyabr)"},
+  {"y": 1935, "t": "Istiqlolchilik harakati mag'lubiyatga uchradi"},
+  {"y": 1936, "t": "Qoraqalpog'iston ASSR O'zSSR tarkibiga kirdi (5-dekabr)"}
+ ],
+ "people": [
+  {"n": "P. Kobozev", "d": "Bolshevik, O'rta Osiyo favqulodda komissari."},
+  {"n": "Madaminbek", "d": "Farg'ona muvaqqat muxtoriyat hukumati boshlig'i, Oliy bosh qo'mondon."},
+  {"n": "Shermuhammadbek", "d": "Farg'ona vodiysidagi harakat yetakchilaridan biri."},
+  {"n": "Olimxon", "d": "Sobiq Buxoro amiri. 1921-yil martda Afg'onistonga o'tgan."},
+  {"n": "Anvar Posho", "d": "Turk generali. 1922-yil avgustda Obidara qishlog'ida halok bo'lgan."},
+  {"n": "Junaydxon", "d": "Xorazmdagi qurolli guruhlar rahbari. 1924-yilda Hirotga yetgan."},
+  {"n": "Turor Risqulov", "d": "Milliy kommunistlar rahbari. Turkiy xalqlar birligi g'oyasini ilgari surgan."},
+  {"n": "Fayzulla Xo'jayev", "d": "O'zSSR Xalq Komissarlari Soveti raisi."},
+  {"n": "Yo'ldosh Oxunboboyev", "d": "O'zSSR Markaziy Ijroiya Qo'mitasi raisi."},
+  {"n": "Y. Rudzutak", "d": "RKP(b) MK O'rta Osiyo byurosi raisi."}
+ ],
+ "terms": [
+  {"n": "Turkiston ASSR", "d": "1918-yilda RSFSR tarkibida tuzilgan avtonom respublika."},
+  {"n": "Harbiy kommunizm", "d": "1918-1920-yillardagi davlat qo'lida markazlashtirilgan siyosat."},
+  {"n": "Oziq-ovqat razvyorstkasi", "d": "Dehqonlardan ortiqcha mahsulotni davlat olish tizimi."},
+  {"n": "Mehnat militarizatsiyasi", "d": "Aholini majburiy mehnatga jalb qilish."},
+  {"n": "NEP", "d": "Yangi iqtisodiy siyosat. Ishlab chiqaruvchiga bir qadar erkinlik bergan."},
+  {"n": "Desyatina", "d": "Rossiyada qo'llangan, 1,09 gektarga teng yer o'lchovi."},
+  {"n": "Istiqlolchilik harakati", "d": "Sovet hokimiyatiga qarshi mustaqillik uchun qurolli kurash."},
+  {"n": "Bosmachilar", "d": "Sovet davrida istiqlolchilarga berilgan nom."},
+  {"n": "Milliy-hududiy chegaralanish", "d": "O'rta Osiyoni milliy respublikalarga bo'lish jarayoni."},
+  {"n": "Panturkizm", "d": "Turkiy xalqlar birligi g'oyasi. Markaz uni tanqid qilgan."}
+ ],
+ "q": [
+  {"id": "u10-07-01", "t": "s", "c": "S", "d": 1, "pg": 105, "q": "1918-yil 30-aprelda qabul qilingan Nizomga ko'ra RSFSR tarkibida qaysi respublika tuzildi?", "o": ["Buxoro Xalq Sovet Respublikasi", "Xorazm Xalq Sovet Respublikasi", "Turkiston ASSR", "O'zbekiston SSR"], "a": 2, "e": "Nizomga ko'ra RSFSR tarkibida Turkiston ASSR tuzilgan. Buxoro va Xiva unga kirmagan."},
+  {"id": "u10-07-02", "t": "s", "c": "S", "d": 2, "pg": 105, "q": "Bolshevik P. Kobozev Toshkentga qanday lavozimda yuborildi?", "o": ["O'rta Osiyo favqulodda komissari", "Turkiston general-gubernatori", "Xalq Komissarlari Soveti raisi", "Buxorodagi siyosiy agent"], "a": 0, "e": "P. Kobozev O'rta Osiyo favqulodda komissari sifatida Toshkentga jo'natilgan."},
+  {"id": "u10-07-03", "t": "s", "c": "S", "d": 2, "pg": 106, "q": "Turkiston ASSR ishlari ustidan nazorat qilish uchun Moskva qanday organ tuzdi?", "o": ["Turkiston Milliy majlisi", "Muvaqqat inqilobiy qo'mita", "Xalq nozirlar kengashi", "Turkiston komissiyasi"], "a": 3, "e": "Moskva Turkiston komissiyasini tuzib, muhim masalalarni uning roziligi bilan hal etgan."},
+  {"id": "u10-07-04", "t": "s", "c": "I", "d": 2, "pg": 107, "q": "1918-1920-yillardagi iqtisodiy siyosat darslikda qanday atalgan?", "o": ["Yangi iqtisodiy siyosat", "Harbiy kommunizm", "Industrlashtirish", "Kollektivlashtirish"], "a": 1, "e": "1918-1920-yillar harbiy kommunizm davri deb atalgan."},
+  {"id": "u10-07-05", "t": "s", "c": "I", "d": 2, "pg": 107, "q": "«Oziq-ovqat razvyorstkasi» nimani anglatgan?", "o": ["Dehqonlarga yer ulashishni", "Savdoni erkinlashtirishni", "Soliqlarning bekor qilinishini", "Dehqonlardan ortiqcha mahsulotni davlat olishini"], "a": 3, "e": "Dehqonlar ortiqcha mahsulotni davlatga topshirgan. Bu oziq-ovqat razvyorstkasi deb atalgan."},
+  {"id": "u10-07-06", "t": "s", "c": "I", "d": 2, "pg": 107, "q": "Yangi iqtisodiy siyosat (NEP) asosida nima yotgan?", "o": ["Butun sanoatni davlat qo'lida jamlash", "Ortiqcha mahsulotni tortib olish", "Ishlab chiqaruvchiga, avvalo dehqonlarga, bir qadar erkinlik berish", "Majburiy mehnatni joriy etish"], "a": 2, "e": "NEP ishlab chiqaruvchiga, avvalo dehqonlarga, bir qadar erkinlik berishga asoslangan."},
+  {"id": "u10-07-07", "t": "s", "c": "S", "d": 2, "pg": 109, "q": "1919-yil 12-oktyabrda Ergashtom ovulida qanday hukumat tuzildi?", "o": ["Farg'ona muvaqqat muxtoriyat hukumati", "Turkiston muxtoriyati hukumati", "Buxoro Xalq Sovet Respublikasi hukumati", "Xorazm Nozirlar Kengashi"], "a": 0, "e": "Ergashtom ovulida Farg'ona muvaqqat muxtoriyat hukumati tuzilgan."},
+  {"id": "u10-07-08", "t": "s", "c": "S", "d": 2, "pg": 110, "q": "Farg'ona muvaqqat muxtoriyat hukumati boshlig'i va qo'shinning Oliy bosh qo'mondoni kim bo'lgan?", "o": ["Shermuhammadbek", "Madaminbek", "Katta Ergash", "Ibrohimbek"], "a": 1, "e": "Hukumat boshlig'i va Oliy bosh qo'mondon Madaminbek edi."},
+  {"id": "u10-07-09", "t": "s", "c": "S", "d": 3, "pg": 111, "q": "1920-yil 6-martda yarash bitimi qaysi shaharda imzolangan?", "o": ["Qo'qon", "Andijon", "Namangan", "Skobelev"], "a": 3, "e": "Yarash bitimi Skobelev shahrida imzolangan."},
+  {"id": "u10-07-10", "t": "s", "c": "S", "d": 2, "pg": 115, "q": "Istiqlolchilik harakati qaysi yilga kelib mag'lubiyatga uchragan?", "o": ["1924-yil", "1929-yil", "1935-yil", "1941-yil"], "a": 2, "e": "1935-yilga kelib istiqlolchilik harakati mag'lubiyatga uchragan."},
+  {"id": "u10-07-11", "t": "s", "c": "S", "d": 2, "pg": 115, "q": "Istiqlolchilik harakatining zaif tomoni nima edi?", "o": ["Yagona markaz ostida birlasha olmaganligi", "Xalq qo'llab-quvvatlamaganligi", "Qurol-yarog'ning ortiqchaligi", "Rahbarlarning yetishmasligi"], "a": 0, "e": "Harakatning zaif tomoni yagona markaz ostida to'liq birlasha olmaganligida edi."},
+  {"id": "u10-07-12", "t": "s", "c": "S", "d": 2, "pg": 117, "q": "1924-yil 12-iyunda RKP(b) MK Siyosiy byurosi O'rta Osiyoni chegaralash haqidagi qarorni kimning taklifi bilan qabul qilgan?", "o": ["Lenin", "Stalin", "Frunze", "Rudzutak"], "a": 1, "e": "Qaror I. V. Stalinning taklifi bilan qabul qilingan."},
+  {"id": "u10-07-13", "t": "s", "c": "S", "d": 2, "pg": 120, "q": "Chegaralanish natijasida Turkiston ASSR, BXSR va XXSR o'rnida nechta milliy davlat birlashmasi tashkil etildi?", "o": ["Ikkita", "Uchta", "Oltita", "O'nta"], "a": 2, "e": "Uchta respublika o'rnida oltita milliy davlat birlashmasi tashkil etilgan."},
+  {"id": "u10-07-14", "t": "s", "c": "S", "d": 2, "pg": 119, "q": "1924-yil 27-oktyabrda SSSR MIK III sessiyasi nima haqida qaror qabul qildi?", "o": ["Turkiston ASSRni tarqatish haqida", "Qo'qonda muxtoriyat tuzish haqida", "Buxoro amirligini tiklash haqida", "O'rta Osiyoda milliy respublikalar tuzish haqida"], "a": 3, "e": "Sessiya O'rta Osiyoda milliy respublikalar tuzish haqida qaror qabul qilgan."},
+  {"id": "u10-07-15", "t": "m", "c": "S", "d": 2, "pg": 125, "q": "Yillarni voqealar bilan mos keltiring.", "l": ["1925-yil fevral", "1927-yil 30-mart", "1929-yil 16-oktyabr", "1936-yil 5-dekabr"], "r": ["Tojikiston SSR tashkil topdi", "Qoraqalpog'iston ASSR O'zSSR tarkibiga kirdi", "O'zSSRning birinchi Konstitutsiyasi qabul qilindi", "O'zSSR ta'sis qurultoyi Buxoroda bo'ldi", "Poytaxt Toshkentga ko'chirildi", "Turkiston ASSR tuzildi"], "a": [3, 2, 0, 1], "e": "1925-yilda ta'sis qurultoyi, 1927-yilda Konstitutsiya, 1929-yilda Tojikiston SSR, 1936-yilda Qoraqalpog'iston ASSR."},
+  {"id": "u10-07-16", "t": "m", "c": "S", "d": 2, "pg": 121, "q": "Shaxslarni ularning lavozimi yoki faoliyati bilan mos keltiring.", "l": ["Turor Risqulov", "Fayzulla Xo'jayev", "Yo'ldosh Oxunboboyev", "Y. Rudzutak"], "r": ["O'zSSR Xalq Komissarlari Soveti raisi", "O'zSSR Markaziy Ijroiya Qo'mitasi raisi", "RKP(b) MK O'rta Osiyo byurosi raisi", "Turkiy xalqlar birligi g'oyasini ilgari surgan milliy kommunist", "Turkiston Milliy majlisi raisi", "Xorazm Kompartiyasi mas'ul kotibi"], "a": [3, 0, 1, 2], "e": "Risqulov turkiy birlik g'oyasini ilgari surgan, Xo'jayev hukumat, Oxunboboyev MIK raisi, Rudzutak byuro raisi edi."},
+  {"id": "u10-07-17", "t": "o", "c": "S", "d": 2, "pg": 111, "q": "Istiqlolchilik harakati rahbarlari haqida javob yozing.", "p": [{"q": "Madaminbek qaysi yilda o'ldirilgan?", "k": ["1920", "1920-yil"]}, {"q": "Sobiq amir Olimxon 1921-yil martda qaysi davlatga o'tib ketgan?", "k": ["Afg'oniston", "Afg'onistonga"]}], "e": "Madaminbek 1920-yil mayda o'ldirilgan. Olimxon 1921-yilda Afg'onistonga o'tgan."},
+  {"id": "u10-07-18", "t": "o", "c": "S", "d": 3, "pg": 113, "q": "Harakatning yakuniy bosqichi haqida javob yozing.", "p": [{"q": "Junaydxon 1924-yil 17-iyunda qaysi shaharga yetib kelgan?", "k": ["Hirot", "Hirotga"]}, {"q": "Anvar Posho 1922-yil avgustda qaysi qishloqda halok bo'lgan?", "k": ["Obidara", "Obidara qishlog'i"]}], "e": "Junaydxon Hirotga yetib kelgan. Anvar Posho Obidara qishlog'ida halok bo'lgan."},
+  {"id": "u10-07-19", "t": "o", "c": "S", "d": 3, "pg": 122, "q": "O'zbekiston SSR haqida javob yozing.", "p": [{"q": "1930-yil 20-sentyabrda poytaxt qaysi shahardan Toshkentga ko'chirilgan?", "k": ["Samarqand", "Samarqanddan"]}, {"q": "Akmal Ikromov bilan birga O'zKP MK mas'ul sekretari etib saylangan Vladimirning familiyasini yozing.", "k": ["Ivanov", "V. Ivanov"]}], "e": "Poytaxt Samarqanddan Toshkentga ko'chirilgan. MK mas'ul sekretarlari Vladimir Ivanov va Akmal Ikromov edi."}
+ ]
+}
